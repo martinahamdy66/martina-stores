@@ -1,349 +1,95 @@
-<!doctype html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>خطوة | أحذية — الدفع عند الاستلام</title>
-<meta name="description" content="خطوة — أحذية. 50 منتج، دفع عند الاستلام وتوصيل لكل محافظات مصر.">
-<meta property="og:title" content="خطوة | أحذية — الدفع عند الاستلام">
-<meta property="og:description" content="خطوة — أحذية. 50 منتج، دفع عند الاستلام وتوصيل لكل محافظات مصر.">
-<meta property="og:type" content="website">
-<meta name="theme-color" content="#ffffff">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
-<style>:root{--bg:#fff;--panel:#fff;--fg:#111;--muted:#777;--accent:#111;--accentfg:#fff;--line:#e5e5e5;--radius:12px}
-*{box-sizing:border-box}
-html,body{margin:0;padding:0}
-body{background:var(--bg);color:var(--fg);font-family:'Cairo',system-ui,-apple-system,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
-header.top{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
-.topbar{display:flex;align-items:center;gap:14px;height:64px}
-.brand{font-weight:800;font-size:20px;letter-spacing:-.3px;display:flex;align-items:center;gap:8px}
-.brand small{font-weight:500;font-size:11px;color:var(--muted);display:block}
-nav.main{display:none;gap:22px;margin-inline-start:26px;font-size:15px;color:var(--muted)}
-nav.main a:hover{color:var(--fg)}
-.top-actions{margin-inline-start:auto;display:flex;align-items:center;gap:14px}
-.cart-link{position:relative;font-weight:700;font-size:15px;padding:8px 12px;border:1px solid var(--line);border-radius:99px}
-.badge{background:var(--accent);color:var(--accentfg);border-radius:99px;font-size:12px;padding:1px 7px;margin-inline-start:6px}
-.hero{position:relative;background:var(--panel);overflow:hidden}
-.hero-in{display:grid;grid-template-columns:1fr;gap:0}
-.hero-copy{padding:44px 16px 34px;max-width:1180px;margin:0 auto}
-.kicker{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);font-weight:700}
-.hero h1{font-size:34px;line-height:1.2;margin:12px 0 12px;letter-spacing:-.5px}
-.hero p{color:var(--muted);font-size:16px;margin:0 0 22px;max-width:46ch}
-.hero-img{width:100%;height:320px;object-fit:cover}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--accent);color:var(--accentfg);border:0;border-radius:var(--radius);padding:14px 22px;font-family:inherit;font-size:16px;font-weight:700;cursor:pointer}
-.btn.wide{width:100%}
-.btn.ghost{background:transparent;color:var(--fg);border:1px solid var(--line)}
-section{padding:34px 0}
-.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:18px}
-.sec-head h2{font-size:22px;margin:0}
-.sec-head a{font-size:14px;color:var(--muted)}
-.cats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.cat{position:relative;border-radius:var(--radius);overflow:hidden;background:var(--panel);border:1px solid var(--line)}
-.cat img{height:150px;width:100%;object-fit:cover}
-.cat b{display:block;padding:12px 14px;font-size:15px}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
-.card .ph{position:relative;aspect-ratio:3/4;background:#f2f2f2;overflow:hidden}
-.card .ph img{width:100%;height:100%;object-fit:cover}
-.tag{position:absolute;inset-inline-start:8px;top:8px;background:var(--accent);color:var(--accentfg);font-size:11px;font-weight:700;padding:3px 8px;border-radius:99px}
-.card .info{padding:10px 12px 14px;display:flex;flex-direction:column;gap:6px}
-.card .nm{font-size:14px;font-weight:600;line-height:1.35;min-height:38px}
-.price{font-weight:800;font-size:16px}
-.price s{color:var(--muted);font-weight:500;font-size:13px;margin-inline-start:8px}
-.sizes{font-size:12px;color:var(--muted)}
-.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}
-.chips::-webkit-scrollbar{display:none}
-.chip{white-space:nowrap;border:1px solid var(--line);background:transparent;color:var(--fg);border-radius:99px;padding:8px 14px;font-family:inherit;font-size:14px;cursor:pointer}
-.chip.on{background:var(--accent);color:var(--accentfg);border-color:var(--accent)}
-.tools{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap}
-.tools input,.tools select{font-family:inherit;font-size:14px;padding:11px 12px;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);color:var(--fg);min-width:0}
-.tools input{flex:1 1 160px}
-.pdp{display:grid;grid-template-columns:1fr;gap:20px;padding-top:18px}
-.pdp .gal img{width:100%;border-radius:var(--radius);object-fit:cover;aspect-ratio:3/4}
-.pdp h1{font-size:24px;margin:0 0 8px;line-height:1.3}
-.pdp .price{font-size:26px}
-.opt{margin:16px 0}
-.opt .lbl{font-size:13px;color:var(--muted);margin-bottom:8px}
-.opts{display:flex;flex-wrap:wrap;gap:8px}
-.opt-btn{border:1px solid var(--line);background:transparent;color:var(--fg);border-radius:8px;padding:9px 14px;font-family:inherit;font-size:14px;cursor:pointer}
-.opt-btn.on{border-color:var(--accent);background:var(--accent);color:var(--accentfg)}
-.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
-.qty button{width:40px;height:44px;border:0;background:transparent;font-size:18px;cursor:pointer;color:var(--fg)}
-.qty span{min-width:40px;text-align:center;font-weight:700}
-.trust{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0}
-.trust div{font-size:13px;color:var(--muted)}
-.trust b{display:block;color:var(--fg);font-size:14px;margin-bottom:2px}
-.rows{display:flex;flex-direction:column;gap:12px}
-.row{display:grid;grid-template-columns:82px 1fr;gap:12px;align-items:center;border:1px solid var(--line);border-radius:var(--radius);padding:10px;background:var(--panel)}
-.row img{width:82px;height:100px;object-fit:cover;border-radius:8px}
-.row .t{font-weight:600;font-size:14px}
-.row .m{font-size:12px;color:var(--muted);margin-top:2px}
-.row .end{margin-inline-start:auto;display:flex;align-items:center;gap:10px}
-.link{background:none;border:0;color:var(--muted);font-family:inherit;font-size:13px;cursor:pointer;text-decoration:underline;padding:0}
-.summary{border:1px solid var(--line);border-radius:var(--radius);padding:16px;background:var(--panel)}
-.summary .l{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin:8px 0}
-.summary .l.total{color:var(--fg);font-weight:800;font-size:18px;border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
-form .f{margin-bottom:14px}
-form label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
-form input,form textarea,form select{width:100%;font-family:inherit;font-size:15px;padding:13px 14px;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);color:var(--fg)}
-.cod{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--accent);border-radius:var(--radius);padding:14px;margin:6px 0 18px;background:color-mix(in srgb,var(--accent) 7%,transparent)}
-.cod b{font-size:14px}
-.cod p{margin:2px 0 0;font-size:12.5px;color:var(--muted)}
-.note{font-size:12px;color:var(--muted);margin-top:10px}
-.done{text-align:center;padding:40px 0}
-.done .big{font-size:44px}
-.done h2{font-size:24px;margin:10px 0}
-footer.site{border-top:1px solid var(--line);margin-top:30px;padding:26px 0;font-size:13px;color:var(--muted)}
-footer.site .fgrid{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between}
-footer.site b{color:var(--fg)}
-@media(min-width:760px){
- nav.main{display:flex}
- .hero-in{grid-template-columns:1.05fr 1fr;align-items:stretch}
- .hero-copy{padding:64px 16px}
- .hero h1{font-size:46px}
- .hero-img{height:100%;min-height:420px}
- .cats{grid-template-columns:repeat(4,1fr)}
- .grid{grid-template-columns:repeat(4,1fr);gap:18px}
- .cat img{height:200px}
- .pdp{grid-template-columns:1fr 1fr;gap:34px}
- .trust{grid-template-columns:repeat(4,1fr)}
- .row{grid-template-columns:100px 1fr auto}
- .row img{width:100px;height:124px}
- .checkout-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:start}
-}
-</style>
-<style>:root{--bg:#ffffff;--panel:#ffffff;--fg:#111318;--muted:#6b7280;--accent:#ff5a1f;--accentfg:#ffffff;--line:#e5e7eb;--radius:12px}</style>
-<meta property="og:image" content="https://images.pexels.com/photos/5560288/pexels-photo-5560288.jpeg?auto=compress&cs=tinysrgb&w=1200">
-<meta property="og:site_name" content="خطوة">
-<meta property="og:locale" content="ar_EG">
-<meta name="twitter:card" content="summary_large_image">
-</head>
-<body data-page="home">
-<header class="top"><div class="wrap topbar">
-  <a class="brand" href="index.html">خطوة<small>أحذية</small></a>
-  <nav class="main">
-    <a href="index.html">الرئيسية</a>
-    <a href="shop.html">المتجر</a>
-    <a href="shop.html?cat=sneakers">سنيكرز</a><a href="shop.html?cat=classic">كلاسيك</a><a href="shop.html?cat=sandals">شبشب وصنادل</a>
-  </nav>
-  <div class="top-actions">
-    <a class="cart-link" href="cart.html">السلة<span class="badge" data-count style="display:none">0</span></a>
-  </div>
-</div></header>
-<main id="app"></main>
-<footer class="site"><div class="wrap">
-  <div class="fgrid">
-    <div><b>خطوة</b><div>أحذية — الدفع عند الاستلام وتوصيل لكل محافظات مصر.</div></div>
-    <div><b>الطلب والتوصيل</b><div>التوصيل من ٢ لـ ٤ أيام عمل · شحن ٣٠ ج.م · مجانًا فوق ١٥٠٠ ج.م</div></div>
-    <div><b>الاستبدال</b><div>استبدال أو إرجاع خلال ١٤ يوم من الاستلام لو المنتج بحالته.</div></div>
-  </div>
-  <div style="margin-top:18px;font-size:12px">© 2026 خطوة — كل الحقوق محفوظة. الأسعار بالجنيه المصري.</div>
-</div></footer>
-<script>window.STORE={"slug": "khatwa", "brand": "خطوة", "tag": "أحذية", "email": "martinahamdy12@gmail.com", "phone": "201000000004", "theme": {"bg": "#ffffff", "panel": "#ffffff", "fg": "#111318", "muted": "#6b7280", "accent": "#ff5a1f", "accentfg": "#ffffff", "line": "#e5e7eb", "radius": "12px"}, "hero": {"img": "sneakers", "kicker": "مشي مرتاح", "h1": "خطوة مريحة… من أول يوم", "p": "سنيكرز خفيف، كلاسيك جلد طبيعي، وشبشب مريح للبيت والبحر. مقاسات من ٣٩ لـ ٤٥.", "cta": "اختار مقاسك"}, "heroImg": "5560288", "cats": [{"key": "sneakers", "label": "سنيكرز", "img": "1027130"}, {"key": "classic", "label": "كلاسيك", "img": "17695225"}, {"key": "sandals", "label": "شبشب وصنادل", "img": "30335806"}], "formKey": "c416bbd9b5b75d7f75f653db04f59a3d"};
-window.PRODUCTS=[{"id": "sneakers-01", "t": "سنيكرز جيرسي خفيف", "p": 4105, "o": 5235, "c": "sneakers", "s": ["39", "40", "41", "42", "43", "44", "45"], "cl": ["أسود", "أبيض", "رمادي", "أزرق", "بيج"], "img": "5560288", "d": "وزن خفيف جدًا مع نعل مرن، مريح للمشي الطويل."}, {"id": "sneakers-02", "t": "سنيكرز مشي يومي", "p": 3955, "o": 5445, "c": "sneakers", "s": ["39", "40", "41", "42", "43", "44", "45"], "cl": ["أسود", "أبيض", "رمادي", "أزرق", "بيج"], "img": "1027130", "d": "قماش بيتنفس بيقلل العرق في الجو الحر."}, {"id": "sneakers-03", "t": "سنيكرز رياضي مرن", "p": 2865, "o": 0, "c": "sneakers", "s": ["39", "40", "41", "42", "43", "44", "45"], "cl": ["أسود", "أبيض", "رمادي", "أزرق", "بيج"], "img": "17695225", "d": "نعل داخلي مبطن بيدعم القدم طول اليوم."}, {"id": "sneakers-04", "t": "سنيكرز قماش بيتنفس", "p": 3145, "o": 4155, "c": "sneakers", "s": ["39", "40", "41", "42", "43", "44", "45"], "cl": ["أسود", "أبيض", "رمادي", "أزرق", "بيج"], "img": "260044", "d": "ينفع للجامعة والشغل والخروج."}, {"id": "sneakers-05", "t": "سنيكرز خفيف للسفر", "p": 3555, "o": 0, "c": "sneakers", "s": ["39", "40", "41", "42", "43", "44", "45"], "cl": ["أسود", "أبيض", "رمادي", "أزرق", "بيج"], "img": "11513443", "d": "وزن خفيف جدًا مع نعل مرن، مريح للمشي الطويل."}, {"id": "sneakers-06", "t": "سنيكرز جيرسي خفيف", "p": 3505, "o": 0, "c": "sneakers", "s": ["39", "40", "41", "42", "43", "44", "45"], "cl": ["أسود", "أبيض", "رمادي", "أزرق", "بيج"], "img": "36053889", "d": "قماش بيتنفس بيقلل العرق في الجو الحر."}, {"id": "sneakers-07", "t": "سنيكرز مشي يومي", "p": 2945, "o": 3975, "c": "sneakers", "s": ["39", "40", "41", "42", "43", "44", "45"], "cl": ["أسود", "أبيض", "رمادي", "أزرق", "بيج"], "img": "631986", "d": "نعل داخلي مبطن بيدعم القدم طول اليوم."}, {"id": "sneakers-08", "t": "سنيكرز رياضي مرن", "p": 3995, "o": 0, "c": "sneakers", "s": ["39", "40", "41", "42", "43", "44", "45"], "cl": ["أسود", "أبيض", "رمادي", "أزرق", "بيج"], "img": "2043476", "d": "ينفع للجامعة والشغل والخروج."}, {"id": "sneakers-09", "t": "سنيكرز قماش بيتنفس", "p": 4465, "o": 0, "c": "sneakers", "s": ["39", "40", "41", "42", "43", "44", "45"], "cl": ["أسود", "أبيض", "رمادي", "أزرق", "بيج"], "img": "40978787", "d": "وزن خفيف جدًا مع نعل مرن، مريح للمشي الطويل."}, {"id": "sneakers-10", "t": "سنيكرز خفيف للسفر", "p": 4475, "o": 6175, "c": "sneakers", "s": ["39", "40", "41", "42", "43", "44", "45"], "cl": ["أسود", "أبيض", "رمادي", "أزرق", "بيج"], "img": "12210270", "d": "قماش بيتنفس بيقلل العرق في الجو الحر."}, {"id": "sneakers-11", "t": "سنيكرز جيرسي خفيف", "p": 4375, "o": 0, "c": "sneakers", "s": ["39", "40", "41", "42", "43", "44", "45"], "cl": ["أسود", "أبيض", "رمادي", "أزرق", "بيج"], "img": "41395495", "d": "نعل داخلي مبطن بيدعم القدم طول اليوم."}, {"id": "sneakers-12", "t": "سنيكرز مشي يومي", "p": 3285, "o": 4685, "c": "sneakers", "s": ["39", "40", "41", "42", "43", "44", "45"], "cl": ["أسود", "أبيض", "رمادي", "أزرق", "بيج"], "img": "37621032", "d": "ينفع للجامعة والشغل والخروج."}, {"id": "sneakers-13", "t": "سنيكرز رياضي مرن", "p": 3075, "o": 0, "c": "sneakers", "s": ["39", "40", "41", "42", "43", "44", "45"], "cl": ["أسود", "أبيض", "رمادي", "أزرق", "بيج"], "img": "14187813", "d": "وزن خفيف جدًا مع نعل مرن، مريح للمشي الطويل."}, {"id": "sneakers-14", "t": "سنيكرز قماش بيتنفس", "p": 4545, "o": 5655, "c": "sneakers", "s": ["39", "40", "41", "42", "43", "44", "45"], "cl": ["أسود", "أبيض", "رمادي", "أزرق", "بيج"], "img": "10070653", "d": "قماش بيتنفس بيقلل العرق في الجو الحر."}, {"id": "sneakers-15", "t": "سنيكرز خفيف للسفر", "p": 4195, "o": 5055, "c": "sneakers", "s": ["39", "40", "41", "42", "43", "44", "45"], "cl": ["أسود", "أبيض", "رمادي", "أزرق", "بيج"], "img": "10133278", "d": "نعل داخلي مبطن بيدعم القدم طول اليوم."}, {"id": "sneakers-16", "t": "سنيكرز جيرسي خفيف", "p": 4425, "o": 0, "c": "sneakers", "s": ["39", "40", "41", "42", "43", "44", "45"], "cl": ["أسود", "أبيض", "رمادي", "أزرق", "بيج"], "img": "27658707", "d": "ينفع للجامعة والشغل والخروج."}, {"id": "sneakers-17", "t": "سنيكرز مشي يومي", "p": 4335, "o": 5585, "c": "sneakers", "s": ["39", "40", "41", "42", "43", "44", "45"], "cl": ["أسود", "أبيض", "رمادي", "أزرق", "بيج"], "img": "4901935", "d": "وزن خفيف جدًا مع نعل مرن، مريح للمشي الطويل."}, {"id": "sneakers-18", "t": "سنيكرز رياضي مرن", "p": 4105, "o": 5065, "c": "sneakers", "s": ["39", "40", "41", "42", "43", "44", "45"], "cl": ["أسود", "أبيض", "رمادي", "أزرق", "بيج"], "img": "8117154", "d": "قماش بيتنفس بيقلل العرق في الجو الحر."}, {"id": "classic-01", "t": "حذاء جلد طبيعي كلاسيك", "p": 4835, "o": 0, "c": "classic", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "أبيض", "بني", "بيج"], "img": "9992899", "d": "جلد طبيعي مدبوغ يدوم سنين مع العناية."}, {"id": "classic-02", "t": "سنيكرز جلد أبيض", "p": 5515, "o": 7255, "c": "classic", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "أبيض", "بني", "بيج"], "img": "36933384", "d": "نعل مطاطي مرن ومريح للاستخدام اليومي."}, {"id": "classic-03", "t": "حذاء لوفر جلد", "p": 5015, "o": 0, "c": "classic", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "أبيض", "بني", "بيج"], "img": "32836908", "d": "تصميم بسيط ينفع مع بنطلون قماش أو جينز."}, {"id": "classic-04", "t": "حذاء رسمي جلد", "p": 4845, "o": 5805, "c": "classic", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "أبيض", "بني", "بيج"], "img": "36212466", "d": "بطانة جلد ناعمة بتقلل الاحتكاك."}, {"id": "classic-05", "t": "سنيكرز جلد مدبوغ", "p": 3445, "o": 4575, "c": "classic", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "أبيض", "بني", "بيج"], "img": "18726333", "d": "جلد طبيعي مدبوغ يدوم سنين مع العناية."}, {"id": "classic-06", "t": "حذاء جلد طبيعي كلاسيك", "p": 4435, "o": 0, "c": "classic", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "أبيض", "بني", "بيج"], "img": "19750710", "d": "نعل مطاطي مرن ومريح للاستخدام اليومي."}, {"id": "classic-07", "t": "سنيكرز جلد أبيض", "p": 3545, "o": 4375, "c": "classic", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "أبيض", "بني", "بيج"], "img": "4452393", "d": "تصميم بسيط ينفع مع بنطلون قماش أو جينز."}, {"id": "classic-08", "t": "حذاء لوفر جلد", "p": 5215, "o": 0, "c": "classic", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "أبيض", "بني", "بيج"], "img": "10352336", "d": "بطانة جلد ناعمة بتقلل الاحتكاك."}, {"id": "classic-09", "t": "حذاء رسمي جلد", "p": 5415, "o": 6475, "c": "classic", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "أبيض", "بني", "بيج"], "img": "33039735", "d": "جلد طبيعي مدبوغ يدوم سنين مع العناية."}, {"id": "classic-10", "t": "سنيكرز جلد مدبوغ", "p": 5475, "o": 0, "c": "classic", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "أبيض", "بني", "بيج"], "img": "37813631", "d": "نعل مطاطي مرن ومريح للاستخدام اليومي."}, {"id": "classic-11", "t": "حذاء جلد طبيعي كلاسيك", "p": 5035, "o": 6575, "c": "classic", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "أبيض", "بني", "بيج"], "img": "7887198", "d": "تصميم بسيط ينفع مع بنطلون قماش أو جينز."}, {"id": "classic-12", "t": "سنيكرز جلد أبيض", "p": 4435, "o": 0, "c": "classic", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "أبيض", "بني", "بيج"], "img": "9992898", "d": "بطانة جلد ناعمة بتقلل الاحتكاك."}, {"id": "classic-13", "t": "حذاء لوفر جلد", "p": 4635, "o": 6345, "c": "classic", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "أبيض", "بني", "بيج"], "img": "36506070", "d": "جلد طبيعي مدبوغ يدوم سنين مع العناية."}, {"id": "classic-14", "t": "حذاء رسمي جلد", "p": 5225, "o": 6805, "c": "classic", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "أبيض", "بني", "بيج"], "img": "36182255", "d": "نعل مطاطي مرن ومريح للاستخدام اليومي."}, {"id": "classic-15", "t": "سنيكرز جلد مدبوغ", "p": 4965, "o": 0, "c": "classic", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "أبيض", "بني", "بيج"], "img": "36181864", "d": "تصميم بسيط ينفع مع بنطلون قماش أو جينز."}, {"id": "classic-16", "t": "حذاء جلد طبيعي كلاسيك", "p": 3665, "o": 4825, "c": "classic", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "أبيض", "بني", "بيج"], "img": "12164656", "d": "بطانة جلد ناعمة بتقلل الاحتكاك."}, {"id": "sandals-01", "t": "شبشب سيليكون مريح", "p": 705, "o": 0, "c": "sandals", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "بني", "أزرق", "رمادي"], "img": "14187813", "d": "سيليكون ناعم مريح للقدم، مناسب للبيت والبحر."}, {"id": "sandals-02", "t": "صندل شاطئ", "p": 1415, "o": 0, "c": "sandals", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "بني", "أزرق", "رمادي"], "img": "40978787", "d": "نعل مضاد للانزلاق، آمن على البلاط المبلول."}, {"id": "sandals-03", "t": "شبشب جلد", "p": 1465, "o": 0, "c": "sandals", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "بني", "أزرق", "رمادي"], "img": "5837196", "d": "جلد طبيعي بيتظبط على القدم مع الوقت."}, {"id": "sandals-04", "t": "صندل رياضي", "p": 1055, "o": 0, "c": "sandals", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "بني", "أزرق", "رمادي"], "img": "40687778", "d": "خفيف جدًا وسهل اللبس والخلع."}, {"id": "sandals-05", "t": "شبشب منزلي مبطن", "p": 1145, "o": 0, "c": "sandals", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "بني", "أزرق", "رمادي"], "img": "10563910", "d": "سيليكون ناعم مريح للقدم، مناسب للبيت والبحر."}, {"id": "sandals-06", "t": "شبشب سيليكون مريح", "p": 1415, "o": 2015, "c": "sandals", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "بني", "أزرق", "رمادي"], "img": "24796900", "d": "نعل مضاد للانزلاق، آمن على البلاط المبلول."}, {"id": "sandals-07", "t": "صندل شاطئ", "p": 1365, "o": 0, "c": "sandals", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "بني", "أزرق", "رمادي"], "img": "35863838", "d": "جلد طبيعي بيتظبط على القدم مع الوقت."}, {"id": "sandals-08", "t": "شبشب جلد", "p": 1425, "o": 0, "c": "sandals", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "بني", "أزرق", "رمادي"], "img": "35166184", "d": "خفيف جدًا وسهل اللبس والخلع."}, {"id": "sandals-09", "t": "صندل رياضي", "p": 1505, "o": 0, "c": "sandals", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "بني", "أزرق", "رمادي"], "img": "29546294", "d": "سيليكون ناعم مريح للقدم، مناسب للبيت والبحر."}, {"id": "sandals-10", "t": "شبشب منزلي مبطن", "p": 1325, "o": 0, "c": "sandals", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "بني", "أزرق", "رمادي"], "img": "4996730", "d": "نعل مضاد للانزلاق، آمن على البلاط المبلول."}, {"id": "sandals-11", "t": "شبشب سيليكون مريح", "p": 1385, "o": 0, "c": "sandals", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "بني", "أزرق", "رمادي"], "img": "27377979", "d": "جلد طبيعي بيتظبط على القدم مع الوقت."}, {"id": "sandals-12", "t": "صندل شاطئ", "p": 1345, "o": 1705, "c": "sandals", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "بني", "أزرق", "رمادي"], "img": "39245998", "d": "خفيف جدًا وسهل اللبس والخلع."}, {"id": "sandals-13", "t": "شبشب جلد", "p": 1115, "o": 1415, "c": "sandals", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "بني", "أزرق", "رمادي"], "img": "39299315", "d": "سيليكون ناعم مريح للقدم، مناسب للبيت والبحر."}, {"id": "sandals-14", "t": "صندل رياضي", "p": 1265, "o": 0, "c": "sandals", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "بني", "أزرق", "رمادي"], "img": "33475834", "d": "نعل مضاد للانزلاق، آمن على البلاط المبلول."}, {"id": "sandals-15", "t": "شبشب منزلي مبطن", "p": 905, "o": 0, "c": "sandals", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "بني", "أزرق", "رمادي"], "img": "27719438", "d": "جلد طبيعي بيتظبط على القدم مع الوقت."}, {"id": "sandals-16", "t": "شبشب سيليكون مريح", "p": 1295, "o": 1755, "c": "sandals", "s": ["39", "40", "41", "42", "43", "44"], "cl": ["أسود", "بني", "أزرق", "رمادي"], "img": "14187813", "d": "خفيف جدًا وسهل اللبس والخلع."}];
-</script>
-<script>/* storefront app */
-const S = window.STORE, P = window.PRODUCTS;
-const CUR = 'ج.م';
-const money = n => n.toLocaleString('en-US') + ' ' + CUR;
-const byId = id => P.find(p => p.id === id);
-const CART_KEY = 'cart_' + S.slug;
-const catLabel = k => (S.cats.find(c => c.key === k) || {}).label || '';
-const IMG = (id, w) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=${w || 900}`;
-
-function getCart() { try { return JSON.parse(localStorage.getItem(CART_KEY)) || []; } catch (e) { return []; } }
-function setCart(c) { localStorage.setItem(CART_KEY, JSON.stringify(c)); paintBadge(); }
-function addToCart(id, size, color, qty) {
-  const c = getCart();
-  const key = id + '|' + (size || '') + '|' + (color || '');
-  const f = c.find(x => x.k === key);
-  if (f) f.q += qty || 1; else c.push({ k: key, id, size, color, q: qty || 1 });
-  setCart(c);
-}
-function cartCount() { return getCart().reduce((a, x) => a + x.q, 0); }
-function cartTotal() { return getCart().reduce((a, x) => a + (byId(x.id) ? byId(x.id).p : 0) * x.q, 0); }
-function paintBadge() {
-  document.querySelectorAll('[data-count]').forEach(el => { const n = cartCount(); el.textContent = n; el.style.display = n ? 'inline-block' : 'none'; });
-}
-function el(html) { const d = document.createElement('div'); d.innerHTML = html.trim(); return d.firstElementChild; }
-
-function card(p) {
-  const off = p.o ? Math.round((1 - p.p / p.o) * 100) : 0;
-  return `<a class="card" href="product.html?p=${p.id}">
-    <div class="ph">${p.img ? `<img loading="lazy" src="${IMG(p.img, 600)}" alt="${p.t}">` : ''}${off ? `<span class="tag">-${off}%</span>` : ''}</div>
-    <div class="info"><div class="nm">${p.t}</div>
-    <div class="price">${money(p.p)}${p.o ? `<s>${money(p.o)}</s>` : ''}</div>
-    <div class="sizes">${catLabel(p.c)}${p.s.length ? ' · ' + p.s.slice(0, 4).join(' / ') : ''}</div></div></a>`;
-}
-function grid(list) { return `<div class="grid">${list.map(card).join('')}</div>`; }
-
-function homeView() {
-  const feat = P.filter(p => p.o).slice(0, 8);
-  const best = (feat.length >= 4 ? feat : P.slice(0, 8));
-  return `
-  <section class="hero" style="padding:0"><div class="hero-in">
-    <div class="hero-copy"><div class="kicker">${S.tag}</div><h1>${S.hero.h1}</h1><p>${S.hero.p}</p>
-    <a class="btn" href="shop.html">${S.hero.cta}</a></div>
-    <img class="hero-img" src="${IMG(S.heroImg, 1100)}" alt="${S.brand}">
-  </div></section>
-  <div class="wrap"><section><div class="sec-head"><h2>تسوّق حسب القسم</h2><a href="shop.html">كل المنتجات</a></div>
-    <div class="cats">${S.cats.map(c => `<a class="cat" href="shop.html?cat=${c.key}">${c.img ? `<img loading="lazy" src="${IMG(c.img, 500)}" alt="${c.label}">` : ''}<b>${c.label}</b></a>`).join('')}</div></section>
-  <section><div class="sec-head"><h2>الأكثر مبيعاً</h2><a href="shop.html">اتفرج على الكل</a></div>${grid(best)}</section>
-  <section><div class="trust">
-    <div><b>دفع عند الاستلام</b>تدفع لما الأوردر يوصلك</div>
-    <div><b>توصيل لكل المحافظات</b>من ٢ لـ ٤ أيام عمل</div>
-    <div><b>استبدال خلال ١٤ يوم</b>لو المقاس مش مناسب</div>
-    <div><b>دعم على واتساب</b>بنرد على استفساراتك بسرعة</div>
-  </div></section>
-  <section><div class="sec-head"><h2>${P.length} منتج في المتجر</h2><a href="shop.html">شوف التشكيلة</a></div>${grid(P.slice(8, 16))}</section></div>`;
-}
-
-function shopView() {
-  const q = new URLSearchParams(location.search);
-  const active = q.get('cat') || 'all';
-  return `<div class="wrap"><section>
-    <div class="sec-head"><h2>${active === 'all' ? 'كل المنتجات' : catLabel(active)}</h2><span style="font-size:13px;color:var(--muted)">${P.length} منتج</span></div>
-    <div class="chips">${['all'].concat(S.cats.map(c => c.key)).map(k => `<a class="chip ${k === active ? 'on' : ''}" href="shop.html${k === 'all' ? '' : '?cat=' + k}">${k === 'all' ? 'الكل' : catLabel(k)}</a>`).join('')}</div>
-    <div class="tools"><input id="q" placeholder="دوّر على منتج…" aria-label="بحث"><select id="sort" aria-label="ترتيب"><option value="n">الأحدث</option><option value="pl">السعر: من الأقل</option><option value="ph">السعر: من الأعلى</option></select></div>
-    <div id="list"></div></section></div>`;
-}
-function shopPaint() {
-  const q = new URLSearchParams(location.search);
-  const cat = q.get('cat') || 'all';
-  const term = (document.getElementById('q').value || '').trim();
-  const sort = document.getElementById('sort').value;
-  let list = P.filter(p => (cat === 'all' || p.c === cat) && (!term || p.t.includes(term) || catLabel(p.c).includes(term)));
-  if (sort === 'pl') list = list.slice().sort((a, b) => a.p - b.p);
-  if (sort === 'ph') list = list.slice().sort((a, b) => b.p - a.p);
-  document.getElementById('list').innerHTML = list.length ? grid(list) : '<p style="color:var(--muted)">مفيش نتايج مطابقة. جرّب كلمة تانية.</p>';
-}
-
-function productView() {
-  const id = new URLSearchParams(location.search).get('p');
-  const p = byId(id) || P[0];
-  const off = p.o ? Math.round((1 - p.p / p.o) * 100) : 0;
-  const related = P.filter(x => x.c === p.c && x.id !== p.id).slice(0, 4);
-  return `<div class="wrap"><div class="pdp">
-    <div class="gal">${p.img ? `<img src="${IMG(p.img, 1000)}" alt="${p.t}">` : ''}</div>
-    <div>
-      <div class="kicker">${catLabel(p.c)}</div>
-      <h1>${p.t}</h1>
-      <div class="price">${money(p.p)}${p.o ? `<s>${money(p.o)}</s>` : ''}${off ? ` <span style="color:var(--accent);font-size:14px">وفّر ${off}%</span>` : ''}</div>
-      <p style="color:var(--muted);margin:14px 0 0">${p.d}</p>
-      ${p.s.length ? `<div class="opt"><div class="lbl">المقاس</div><div class="opts" id="sizes">${p.s.map((s, i) => `<button class="opt-btn ${i === 0 ? 'on' : ''}" data-v="${s}">${s}</button>`).join('')}</div></div>` : ''}
-      ${p.cl.length ? `<div class="opt"><div class="lbl">اللون</div><div class="opts" id="colors">${p.cl.map((c, i) => `<button class="opt-btn ${i === 0 ? 'on' : ''}" data-v="${c}">${c}</button>`).join('')}</div></div>` : ''}
-      <div class="opt"><div class="lbl">الكمية</div><div class="qty"><button id="minus">−</button><span id="qty">1</span><button id="plus">+</button></div></div>
-      <button class="btn wide" id="buy">اشتري الآن · دفع عند الاستلام</button>
-      <button class="btn ghost wide" id="add" style="margin-top:10px">أضف للسلة</button>
-      <div class="note">الشحن ٣٠ ج.م — مجانًا للأوردرات فوق ١٥٠٠ ج.م. الاستبدال متاح خلال ١٤ يوم.</div>
-    </div></div>
-    <section><div class="sec-head"><h2>ممكن يعجبك كمان</h2><a href="shop.html?cat=${p.c}">كل ${catLabel(p.c)}</a></div>${grid(related)}</section></div>`;
-}
-function productWire(p) {
-  let size = p.s[0] || '', color = p.cl[0] || '', qty = 1;
-  const pick = (boxId, set) => { const box = document.getElementById(boxId); if (!box) return; box.addEventListener('click', e => { const b = e.target.closest('.opt-btn'); if (!b) return; [...box.children].forEach(x => x.classList.remove('on')); b.classList.add('on'); set(b.dataset.v); }); };
-  pick('sizes', v => size = v); pick('colors', v => color = v);
-  document.getElementById('plus').onclick = () => { qty = Math.min(9, qty + 1); document.getElementById('qty').textContent = qty; };
-  document.getElementById('minus').onclick = () => { qty = Math.max(1, qty - 1); document.getElementById('qty').textContent = qty; };
-  document.getElementById('add').onclick = () => { addToCart(p.id, size, color, qty); location.href = 'cart.html'; };
-  document.getElementById('buy').onclick = () => { addToCart(p.id, size, color, qty); location.href = 'checkout.html'; };
-}
-
-function cartView() {
-  const c = getCart();
-  if (!c.length) return `<div class="wrap"><div class="done"><div class="big">🛒</div><h2>السلة فاضية</h2><p style="color:var(--muted)">اختار اللي يعجبك من التشكيلة وابدأ التسوق.</p><a class="btn" href="shop.html">اتفرج على المنتجات</a></div></div>`;
-  const sub = cartTotal(), ship = sub >= 1500 ? 0 : 30;
-  return `<div class="wrap"><section><div class="sec-head"><h2>سلة المشتريات</h2><span style="font-size:13px;color:var(--muted)">${cartCount()} قطعة</span></div>
-  <div class="checkout-grid"><div class="rows">${c.map(x => { const p = byId(x.id); if (!p) return ''; return `<div class="row"><img src="${IMG(p.img, 300)}" alt="${p.t}"><div><div class="t">${p.t}</div><div class="m">${[x.size, x.color].filter(Boolean).join(' · ')}</div><div class="m">${money(p.p)} × ${x.q}</div></div>
-  <div class="end"><div class="qty"><button data-dec="${x.k}">−</button><span>${x.q}</span><button data-inc="${x.k}">+</button></div><button class="link" data-del="${x.k}">حذف</button></div></div>`; }).join('')}</div>
-  <div class="summary"><div class="l"><span>الإجمالي الفرعي</span><span>${money(sub)}</span></div><div class="l"><span>الشحن</span><span>${ship ? money(ship) : 'مجاني'}</span></div><div class="l total"><span>الإجمالي</span><span>${money(sub + ship)}</span></div>
-  <a class="btn wide" href="checkout.html" style="margin-top:14px">إتمام الطلب</a><div class="note">الدفع عند الاستلام — مفيش دفع أونلاين.</div></div></div></section></div>`;
-}
-function cartWire() {
-  document.addEventListener('click', e => {
-    const inc = e.target.closest('[data-inc]'), dec = e.target.closest('[data-dec]'), del = e.target.closest('[data-del]');
-    if (!inc && !dec && !del) return;
-    const c = getCart();
-    const key = (inc || dec || del).dataset.inc || (inc || dec || del).dataset.dec || (inc || dec || del).dataset.del;
-    const it = c.find(x => x.k === key); if (!it) return;
-    if (inc) it.q = Math.min(9, it.q + 1);
-    if (dec) it.q -= 1;
-    if (del) it.q = 0;
-    setCart(c.filter(x => x.q > 0));
-    render();
-  });
-}
-
-function checkoutView() {
-  const c = getCart();
-  if (!c.length) return `<div class="wrap"><div class="done"><h2>مفيش حاجة في السلة</h2><a class="btn" href="shop.html">اتفرج على المنتجات</a></div></div>`;
-  const sub = cartTotal(), ship = sub >= 1500 ? 0 : 30;
-  return `<div class="wrap"><section><div class="sec-head"><h2>إتمام الطلب</h2></div><div class="checkout-grid">
-  <form id="order">
-    <div class="f"><label for="name">الاسم بالكامل</label><input id="name" required placeholder="مثال: مروان أحمد"></div>
-    <div class="f"><label for="phone">رقم الموبايل</label><input id="phone" required inputmode="tel" placeholder="01xxxxxxxxx"></div>
-    <div class="f"><label for="gov">المحافظة</label><input id="gov" required placeholder="مثال: القاهرة"></div>
-    <div class="f"><label for="addr">العنوان بالتفصيل</label><textarea id="addr" rows="3" required placeholder="الشارع، رقم العمارة، الدور، علامة مميزة"></textarea></div>
-    <div class="f"><label for="notes">ملاحظات (اختياري)</label><input id="notes" placeholder="وقت مناسب للتوصيل أو أي تفاصيل"></div>
-    <div class="cod"><span>💵</span><div><b>الدفع عند الاستلام</b><p>هتدفع كاش للمندوب لما الأوردر يوصلك. مفيش دفع أونلاين ولا بيانات كارت.</p></div></div>
-    <button class="btn wide" type="submit" id="submitBtn">تأكيد الطلب</button>
-    <div class="note" id="err" style="color:#c0392b"></div>
-  </form>
-  <div class="summary"><b style="font-size:15px">ملخص الأوردر</b>
-    ${c.map(x => { const p = byId(x.id); return `<div class="l"><span>${p.t} × ${x.q}</span><span>${money(p.p * x.q)}</span></div>`; }).join('')}
-    <div class="l"><span>الشحن</span><span>${ship ? money(ship) : 'مجاني'}</span></div>
-    <div class="l total"><span>الإجمالي</span><span>${money(sub + ship)}</span></div></div>
-  </div></section></div>`;
-}
-function checkoutWire() {
-  const form = document.getElementById('order'); if (!form) return;
-  form.addEventListener('submit', async e => {
-    e.preventDefault();
-    const name = document.getElementById('name').value.trim();
-    const phone = document.getElementById('phone').value.trim();
-    const gov = document.getElementById('gov').value.trim();
-    const addr = document.getElementById('addr').value.trim();
-    const notes = document.getElementById('notes').value.trim();
-    const err = document.getElementById('err');
-    if (!/^01[0125]\d{8}$/.test(phone.replace(/\s/g, ''))) { err.textContent = 'رقم الموبايل مش صح — اكتبه بالشكل 01xxxxxxxxx'; return; }
-    if (name.length < 3 || addr.length < 8) { err.textContent = 'راجع الاسم والعنوان'; return; }
-    const c = getCart(), sub = cartTotal(), ship = sub >= 1500 ? 0 : 30;
-    const items = c.map(x => { const p = byId(x.id); return `${p.t} (${[x.size, x.color].filter(Boolean).join(' / ')}) × ${x.q} = ${p.p * x.q}`; }).join(' | ');
-    const orderNo = S.slug.toUpperCase().slice(0, 2) + Date.now().toString().slice(-6);
-    const btn = document.getElementById('submitBtn'); btn.disabled = true; btn.textContent = 'جاري تأكيد الطلب…';
-    const payload = { _subject: `أوردر جديد ${orderNo} — ${S.brand}`, order: orderNo, store: S.brand, name, phone, governorate: gov, address: addr, notes, items, subtotal: sub, shipping: ship, total: sub + ship, payment: 'الدفع عند الاستلام' };
-    const post = fetch('https://formsubmit.co/ajax/' + S.formKey, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(payload) });
-    try { await Promise.race([post, new Promise(r => setTimeout(r, 6000))]); } catch (e2) { /* order still shown and saved locally */ }
-    const orders = JSON.parse(localStorage.getItem('orders_' + S.slug) || '[]');
-    orders.push({ ...payload, at: new Date().toISOString() });
-    localStorage.setItem('orders_' + S.slug, JSON.stringify(orders));
-    setCart([]);
-    const wa = 'https://wa.me/' + S.phone + '?text=' + encodeURIComponent('أوردر رقم ' + orderNo + ' — ' + name + ' — ' + phone + ' — ' + addr);
-    const doneHtml = '<div class="wrap"><div class="done"><div class="big">✅</div><h2>تم استلام أوردرك</h2>'
-      + '<p style="color:var(--muted)">رقم الأوردر: <b style="color:var(--fg)">' + orderNo + '</b><br>هنكلمك على ' + phone + ' لتأكيد التوصيل. الدفع عند الاستلام.</p>'
-      + '<a class="btn" href="' + wa + '" target="_blank" rel="noopener" style="margin-inline-end:8px">أرسل التفاصيل على واتساب</a>'
-      + '<a class="btn ghost" href="shop.html">كمّل تسوق</a></div></div>';
-    document.getElementById('app').innerHTML = doneHtml;
-    window.scrollTo(0, 0);
-  });
-}
-
-function render() {
-  const page = document.body.dataset.page;
-  const app = document.getElementById('app');
-  if (page === 'home') app.innerHTML = homeView();
-  else if (page === 'shop') { app.innerHTML = shopView(); document.getElementById('q').addEventListener('input', shopPaint); document.getElementById('sort').addEventListener('change', shopPaint); shopPaint(); }
-  else if (page === 'product') { const id = new URLSearchParams(location.search).get('p'); app.innerHTML = productView(); productWire(byId(id) || P[0]); }
-  else if (page === 'cart') { app.innerHTML = cartView(); cartWire(); }
-  else if (page === 'checkout') { app.innerHTML = checkoutView(); checkoutWire(); }
-  paintBadge();
-}
-document.addEventListener('DOMContentLoaded', render);
-</script>
-</body>
-</html>
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>خطوة | أحذية — الدفع عند الاستلام</title><meta name="description" content="خطوة — جلد طبيعي وسول مرن. من الشغل للخروج، بمقاسات كاملة وتوصيل لكل المحافظات.">
+<meta property="og:title" content="خطوة | أحذية — الدفع عند الاستلام"><meta property="og:description" content="خطوة — جلد طبيعي وسول مرن. من الشغل للخروج، بمقاسات كاملة وتوصيل لكل المحافظات.">
+<meta property="og:type" content="website"><meta property="og:image" content="img/hero.webp">
+<meta name="theme-color" content="#F4F5F7">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto Kufi Arabic:wght@400;700;800&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body data-page="home"><div class="bar"><div class="in"><span>توصيل لكل محافظات مصر</span> <span>الدفع عند الاستلام</span> <span>استبدال خلال ١٤ يوم</span> <span>شحن مجاني فوق 1,500 ج.م</span> <span>توصيل لكل محافظات مصر</span> <span>الدفع عند الاستلام</span> <span>استبدال خلال ١٤ يوم</span> <span>شحن مجاني فوق 1,500 ج.م</span> <span>توصيل لكل محافظات مصر</span> <span>الدفع عند الاستلام</span> <span>استبدال خلال ١٤ يوم</span> <span>شحن مجاني فوق 1,500 ج.م</span><span>توصيل لكل محافظات مصر</span> <span>الدفع عند الاستلام</span> <span>استبدال خلال ١٤ يوم</span> <span>شحن مجاني فوق 1,500 ج.م</span> <span>توصيل لكل محافظات مصر</span> <span>الدفع عند الاستلام</span> <span>استبدال خلال ١٤ يوم</span> <span>شحن مجاني فوق 1,500 ج.م</span> <span>توصيل لكل محافظات مصر</span> <span>الدفع عند الاستلام</span> <span>استبدال خلال ١٤ يوم</span> <span>شحن مجاني فوق 1,500 ج.م</span></div></div><header class="hdr"><div class="wrap row">
+<a class="logo" href="index.html"><span class="ar">خطوة</span><span class="en">KHATWA</span></a>
+<nav><a href="shop.html">المتجر</a><a href="index.html#cats">الأقسام</a><a href="index.html#story">عن خطوة</a></nav>
+<div class="tools">
+<a class="cartbtn" href="cart.html">السلة <b data-count style="display:none">0</b></a>
+</div></div></header><main>
+<section style="padding:0" class="hero split"><img src="img/hero.webp" alt="حذاء يمشي معاك اليوم كله" width="2000" height="1125"><div class="ov"></div>
+<div class="copy"><span class="lat">KHATWA — أحذية</span>
+<h1>حذاء يمشي معاك اليوم كله</h1><p>جلد طبيعي وسول مرن. من الشغل للخروج، بمقاسات كاملة وتوصيل لكل المحافظات.</p><a class="btn" href="shop.html">شوف الأحذية</a></div></section>
+<section id="cats"><div class="wrap"><div class="sechead"><div><span class="lat">مقاسات ٣٦–٤٥</span><h2>تسوّق حسب القسم</h2></div><a href="shop.html">كل المنتجات (59)</a></div>
+<div class="cats"><a class="cat rv" href="shop.html?cat=sneakers"><img loading="lazy" src="img/kh01.webp" alt="سنيكرز"><span class="lb"><b>سنيكرز</b><i>49 قطعة</i></span></a><a class="cat rv" href="shop.html?cat=classic"><img loading="lazy" src="img/kh17.webp" alt="كلاسيك"><span class="lb"><b>كلاسيك</b><i>4 قطعة</i></span></a><a class="cat rv" href="shop.html?cat=boots"><img loading="lazy" src="img/kh15.webp" alt="بوت"><span class="lb"><b>بوت</b><i>2 قطعة</i></span></a><a class="cat rv" href="shop.html?cat=sandals"><img loading="lazy" src="img/kh27.webp" alt="صنادل وملو"><span class="lb"><b>صنادل وملو</b><i>4 قطعة</i></span></a></div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="sechead"><div><span class="lat">NEW IN</span><h2>وصل حديثًا</h2></div><a href="shop.html">شوف الكل</a></div>
+<div class="grid"><article class="card rv" data-cat="sneakers" data-p="2899" data-n="0">
+<a href="product-kh01.html"><div class="ph"><img loading="lazy" src="img/kh01.webp" alt="سنيكرز جلد أبيض" width="1000" height="1333"><span class="tag">جديد</span></div></a>
+<a href="product-kh01.html"><h3 class="nm">سنيكرز جلد أبيض</h3></a>
+<div class="pr">2,899 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="kh01">أضف للسلة</button></article><article class="card rv" data-cat="sneakers" data-p="3199" data-n="1">
+<a href="product-kh02.html"><div class="ph"><img loading="lazy" src="img/kh02.webp" alt="سنيكرز مونوجرام بيج" width="1000" height="1333"><span class="tag">جديد</span></div></a>
+<a href="product-kh02.html"><h3 class="nm">سنيكرز مونوجرام بيج</h3></a>
+<div class="pr">3,199 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="kh02">أضف للسلة</button></article><article class="card rv" data-cat="sneakers" data-p="2899" data-n="2">
+<a href="product-kh03.html"><div class="ph"><img loading="lazy" src="img/kh03.webp" alt="سنيكرز لووي أبيض وأسود" width="1000" height="1333"><span class="tag">جديد</span></div></a>
+<a href="product-kh03.html"><h3 class="nm">سنيكرز لووي أبيض وأسود</h3></a>
+<div class="pr">2,899 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="kh03">أضف للسلة</button></article><article class="card rv" data-cat="sneakers" data-p="3299" data-n="3">
+<a href="product-kh04.html"><div class="ph"><img loading="lazy" src="img/kh04.webp" alt="سنيكرز أودلي" width="1000" height="1333"></div></a>
+<a href="product-kh04.html"><h3 class="nm">سنيكرز أودلي</h3></a>
+<div class="pr">3,299 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="kh04">أضف للسلة</button></article><article class="card rv" data-cat="sneakers" data-p="3199" data-n="4">
+<a href="product-kh05.html"><div class="ph"><img loading="lazy" src="img/kh05.webp" alt="سنيكرز ماجنت بلاتفورم" width="1000" height="1333"></div></a>
+<a href="product-kh05.html"><h3 class="nm">سنيكرز ماجنت بلاتفورم</h3></a>
+<div class="pr">3,199 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="kh05">أضف للسلة</button></article><article class="card rv" data-cat="sneakers" data-p="3299" data-n="5">
+<a href="product-kh06.html"><div class="ph"><img loading="lazy" src="img/kh06.webp" alt="سنيكرز أسود مبطن" width="1000" height="1333"></div></a>
+<a href="product-kh06.html"><h3 class="nm">سنيكرز أسود مبطن</h3></a>
+<div class="pr">3,299 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="kh06">أضف للسلة</button></article><article class="card rv" data-cat="sneakers" data-p="3199" data-n="6">
+<a href="product-kh07.html"><div class="ph"><img loading="lazy" src="img/kh07.webp" alt="سنيكرز كولتون أبيض" width="1000" height="1333"></div></a>
+<a href="product-kh07.html"><h3 class="nm">سنيكرز كولتون أبيض</h3></a>
+<div class="pr">3,199 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="kh07">أضف للسلة</button></article><article class="card rv" data-cat="sneakers" data-p="3299" data-n="7">
+<a href="product-kh08.html"><div class="ph"><img loading="lazy" src="img/kh08.webp" alt="سنيكرز أوروين" width="1000" height="1333"></div></a>
+<a href="product-kh08.html"><h3 class="nm">سنيكرز أوروين</h3></a>
+<div class="pr">3,299 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="kh08">أضف للسلة</button></article></div></div></section>
+<section id="story" style="padding:0"><div class="story"><div class="im"><img loading="lazy" src="img/story.webp" alt="خطوة"></div>
+<div class="tx"><span class="lat">KHATWA</span><h2>الراحة مش رفاهية.</h2><p>خطوة بتبدأ من النعل: سول مرن بيمتص المشي، جلد بيتوسّع مع الرجل بعد أسبوع، وبطانة بتنفّس. بنجرّب كل موديل على مشي حقيقي قبل ما ينزل، عشان الحذاء اللي مش مريح مش هيتلبس.</p>
+<a class="btn ghost" href="shop.html">اتفرج على التشكيلة</a></div></div></section>
+<section><div class="wrap"><div class="sechead"><div><span class="lat">BEST SELLERS</span><h2>الأكثر طلبًا</h2></div></div>
+<div class="grid"><article class="card rv" data-cat="sneakers" data-p="2899" data-n="0">
+<a href="product-kh01.html"><div class="ph"><img loading="lazy" src="img/kh01.webp" alt="سنيكرز جلد أبيض" width="1000" height="1333"><span class="tag">جديد</span></div></a>
+<a href="product-kh01.html"><h3 class="nm">سنيكرز جلد أبيض</h3></a>
+<div class="pr">2,899 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="kh01">أضف للسلة</button></article><article class="card rv" data-cat="sneakers" data-p="3199" data-n="1">
+<a href="product-kh02.html"><div class="ph"><img loading="lazy" src="img/kh02.webp" alt="سنيكرز مونوجرام بيج" width="1000" height="1333"><span class="tag">جديد</span></div></a>
+<a href="product-kh02.html"><h3 class="nm">سنيكرز مونوجرام بيج</h3></a>
+<div class="pr">3,199 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="kh02">أضف للسلة</button></article><article class="card rv" data-cat="sneakers" data-p="2899" data-n="2">
+<a href="product-kh03.html"><div class="ph"><img loading="lazy" src="img/kh03.webp" alt="سنيكرز لووي أبيض وأسود" width="1000" height="1333"><span class="tag">جديد</span></div></a>
+<a href="product-kh03.html"><h3 class="nm">سنيكرز لووي أبيض وأسود</h3></a>
+<div class="pr">2,899 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="kh03">أضف للسلة</button></article><article class="card rv" data-cat="sneakers" data-p="3299" data-n="3">
+<a href="product-kh04.html"><div class="ph"><img loading="lazy" src="img/kh04.webp" alt="سنيكرز أودلي" width="1000" height="1333"></div></a>
+<a href="product-kh04.html"><h3 class="nm">سنيكرز أودلي</h3></a>
+<div class="pr">3,299 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="kh04">أضف للسلة</button></article></div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="trust"><div><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><b>الدفع عند الاستلام</b><span>تدفع لما الأوردر يوصلك</span></div><div><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><b>توصيل ٢–٤ أيام</b><span>لكل محافظات مصر، مجانًا فوق ١٥٠٠ جنيه</span></div><div><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><b>استبدال مقاس</b><span>المقاس ضيّق؟ بنستبدله مجانًا مرة</span></div><div><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><b>دليل مقاسات</b><span>جدول تحويل لكل موديل على واتساب</span></div></div></div></section>
+</main><footer class="foot"><div class="wrap">
+<div class="top">
+<div><p class="big">خطوة</p><p style="color:var(--muted);font-size:13.5px;max-width:34ch;margin:0">أحذية بجلد طبيعي وسول مرن. مقاسات من ٣٦ لـ ٤٥.</p></div>
+<div><h4>المتجر</h4><ul><li><a href="shop.html">كل المنتجات</a></li><li><a href="shop.html?cat=sneakers">سنيكرز</a></li><li><a href="shop.html?cat=classic">كلاسيك</a></li><li><a href="shop.html?cat=boots">بوت</a></li><li><a href="shop.html?cat=sandals">صنادل وملو</a></li></ul></div>
+<div><h4>المساعدة</h4><ul><li><a href="index.html#story">عن البراند</a></li><li>الشحن والاستبدال</li><li>سياسة الخصوصية</li><li>تواصل على واتساب</li></ul></div>
+</div>
+<div class="bt"><span>© ٢٠٢٦ خطوة — كل الحقوق محفوظة</span><span>الدفع عند الاستلام · توصيل ٢–٤ أيام</span></div>
+</div></footer><script>window.DATA={"slug": "khatwa", "brand": "خطوة", "cur": "ج.م", "freeShip": 1500, "ship": 40, "phone": "201000000004", "formKey": "c416bbd9b5b75d7f75f653db04f59a3d", "code": "KT", "products": [{"id": "kh01", "t": "سنيكرز جلد أبيض", "p": 2899, "img": "kh01", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh02", "t": "سنيكرز مونوجرام بيج", "p": 3199, "img": "kh02", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh03", "t": "سنيكرز لووي أبيض وأسود", "p": 2899, "img": "kh03", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh04", "t": "سنيكرز أودلي", "p": 3299, "img": "kh04", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh05", "t": "سنيكرز ماجنت بلاتفورم", "p": 3199, "img": "kh05", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh06", "t": "سنيكرز أسود مبطن", "p": 3299, "img": "kh06", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh07", "t": "سنيكرز كولتون أبيض", "p": 3199, "img": "kh07", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh08", "t": "سنيكرز أوروين", "p": 3299, "img": "kh08", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh09", "t": "سنيكرز أوكتافيا", "p": 3699, "img": "kh09", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh10", "t": "سنيكرز ماجنت", "p": 3499, "img": "kh10", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh11", "t": "سنيكرز أولاني", "p": 3299, "img": "kh11", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh12", "t": "سنيكرز أخضر بنعل جلد", "p": 3299, "img": "kh12", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh13", "t": "سنيكرز كالفن كلاين بلاتفورم", "p": 2499, "img": "kh13", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh14", "t": "سنيكرز أوكتافيا ٢", "p": 2699, "img": "kh14", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh15", "t": "بوت UGG ميني بيج", "p": 5600, "img": "kh15", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh16", "t": "بوت UGG ميني أسود", "p": 5600, "img": "kh16", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh17", "t": "سنيكرز زينيا توب", "p": 15300, "img": "kh17", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh18", "t": "سنيكرز زينيا بني", "p": 15300, "img": "kh18", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh19", "t": "سنيكرز ماكوين كريستال", "p": 13250, "img": "kh19", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh20", "t": "سنيكرز جولدن جوس بول ستار", "p": 11850, "img": "kh20", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh21", "t": "سنيكرز جولدن جوس ترو ستار", "p": 11850, "img": "kh21", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh22", "t": "سنيكرز بيكيت بيج", "p": 11850, "img": "kh22", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh23", "t": "سنيكرز بيكيت أسود", "p": 11850, "img": "kh23", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh24", "t": "سنيكرز لوي أون بيج", "p": 4800, "img": "kh24", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh25", "t": "سنيكرز لوي أون نبيتي", "p": 4800, "img": "kh25", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh26", "t": "سنيكرز لوي أون أحمر", "p": 4800, "img": "kh26", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh27", "t": "مول أديداس سامبا أسود", "p": 4400, "img": "kh27", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh28", "t": "مول أديداس سامبا بيج", "p": 4400, "img": "kh28", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh29", "t": "سنيكرز أونيتسوكا مكسيكو ٦٦", "p": 3700, "img": "kh29", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh30", "t": "سنيكرز أسيكس كايانو ١٤", "p": 4000, "img": "kh30", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh31", "t": "سنيكرز ماكوين جراڤيتي أسود", "p": 5500, "img": "kh31", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh32", "t": "سنيكرز ماكوين جراڤيتي رنر", "p": 6500, "img": "kh32", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh33", "t": "سنيكرز ماكوين ذهبي", "p": 5500, "img": "kh33", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh34", "t": "سنيكرز ماكوين أسود لامع", "p": 6000, "img": "kh34", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh35", "t": "سنيكرز ماكوين أبيض بحواف سوداء", "p": 5500, "img": "kh35", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh36", "t": "سنيكرز ماكوين أبيض", "p": 5500, "img": "kh36", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh37", "t": "سنيكرز ماكوين أبيض وأسود", "p": 5500, "img": "kh37", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh38", "t": "سنيكرز ماكوين جراڤيتي أبيض", "p": 5500, "img": "kh38", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh39", "t": "سنيكرز ماكوين أسود وأبيض", "p": 5500, "img": "kh39", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh40", "t": "سنيكرز ماكوين أسود", "p": 5500, "img": "kh40", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh41", "t": "سنيكرز بروكس جلسرين GTS", "p": 6000, "img": "kh41", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh42", "t": "سنيكرز نايك بيج لو", "p": 5000, "img": "kh42", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh43", "t": "سنيكرز جوردان MVP ٩٢", "p": 7000, "img": "kh43", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh44", "t": "سنيكرز أون كلاود مونستر", "p": 7000, "img": "kh44", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh45", "t": "سنيكرز إير ماكس ٩٧", "p": 4500, "img": "kh45", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh46", "t": "سنيكرز توبو أتموس", "p": 5000, "img": "kh46", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh47", "t": "سنيكرز هوكا بوندي ٩", "p": 6000, "img": "kh47", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh48", "t": "سنيكرز دانك فوشيا", "p": 4000, "img": "kh48", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh49", "t": "سنيكرز أسيكس GT ٢٠٠٠", "p": 5500, "img": "kh49", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh50", "t": "سنيكرز نيو بالانس ١٠٨٠", "p": 6000, "img": "kh50", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh51", "t": "سنيكرز بروكس جلسرين ٢٣", "p": 6000, "img": "kh51", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh52", "t": "سنيكرز نايك شوكس", "p": 6000, "img": "kh52", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh53", "t": "كروكس كلاسيك أسود", "p": 1950, "img": "kh53", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh54", "t": "سنيكرز بوما بارك رمادي", "p": 2650, "img": "kh54", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh55", "t": "سنيكرز جوردان ١ ميد فضي", "p": 2650, "img": "kh55", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh56", "t": "كروكس بيا باند بفرو", "p": 1650, "img": "kh56", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh57", "t": "سنيكرز أون كلاود نوفا أسود", "p": 2100, "img": "kh57", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh58", "t": "سنيكرز أون كلاود نوفا أبيض", "p": 3450, "img": "kh58", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}, {"id": "kh59", "t": "سنيكرز أديداس سامبا كحلي", "p": 2650, "img": "kh59", "sz": ["٣٨", "٣٩", "٤٠", "٤١", "٤٢", "٤٣", "٤٤", "٤٥"]}]};</script><script src="app.js"></script></body></html>
