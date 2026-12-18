@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سلة المشتريات | نُوار</title>
+<meta name="description" content="نُوار — أزياء نسائية. 55 منتج، دفع عند الاستلام وتوصيل لكل محافظات مصر.">
+<meta property="og:title" content="سلة المشتريات | نُوار">
+<meta property="og:description" content="نُوار — أزياء نسائية. 55 منتج، دفع عند الاستلام وتوصيل لكل محافظات مصر.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#fdfaf7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>:root{--bg:#fff;--panel:#fff;--fg:#111;--muted:#777;--accent:#111;--accentfg:#fff;--line:#e5e5e5;--radius:12px}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font-family:'Cairo',system-ui,-apple-system,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+header.top{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.topbar{display:flex;align-items:center;gap:14px;height:64px}
+.brand{font-weight:800;font-size:20px;letter-spacing:-.3px;display:flex;align-items:center;gap:8px}
+.brand small{font-weight:500;font-size:11px;color:var(--muted);display:block}
+nav.main{display:none;gap:22px;margin-inline-start:26px;font-size:15px;color:var(--muted)}
+nav.main a:hover{color:var(--fg)}
+.top-actions{margin-inline-start:auto;display:flex;align-items:center;gap:14px}
+.cart-link{position:relative;font-weight:700;font-size:15px;padding:8px 12px;border:1px solid var(--line);border-radius:99px}
+.badge{background:var(--accent);color:var(--accentfg);border-radius:99px;font-size:12px;padding:1px 7px;margin-inline-start:6px}
+.hero{position:relative;background:var(--panel);overflow:hidden}
+.hero-in{display:grid;grid-template-columns:1fr;gap:0}
+.hero-copy{padding:44px 16px 34px;max-width:1180px;margin:0 auto}
+.kicker{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);font-weight:700}
+.hero h1{font-size:34px;line-height:1.2;margin:12px 0 12px;letter-spacing:-.5px}
+.hero p{color:var(--muted);font-size:16px;margin:0 0 22px;max-width:46ch}
+.hero-img{width:100%;height:320px;object-fit:cover}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--accent);color:var(--accentfg);border:0;border-radius:var(--radius);padding:14px 22px;font-family:inherit;font-size:16px;font-weight:700;cursor:pointer}
+.btn.wide{width:100%}
+.btn.ghost{background:transparent;color:var(--fg);border:1px solid var(--line)}
+section{padding:34px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:18px}
+.sec-head h2{font-size:22px;margin:0}
+.sec-head a{font-size:14px;color:var(--muted)}
+.cats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.cat{position:relative;border-radius:var(--radius);overflow:hidden;background:var(--panel);border:1px solid var(--line)}
+.cat img{height:150px;width:100%;object-fit:cover}
+.cat b{display:block;padding:12px 14px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.card .ph{position:relative;aspect-ratio:3/4;background:#f2f2f2;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;inset-inline-start:8px;top:8px;background:var(--accent);color:var(--accentfg);font-size:11px;font-weight:700;padding:3px 8px;border-radius:99px}
+.card .info{padding:10px 12px 14px;display:flex;flex-direction:column;gap:6px}
+.card .nm{font-size:14px;font-weight:600;line-height:1.35;min-height:38px}
+.price{font-weight:800;font-size:16px}
+.price s{color:var(--muted);font-weight:500;font-size:13px;margin-inline-start:8px}
+.sizes{font-size:12px;color:var(--muted)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{white-space:nowrap;border:1px solid var(--line);background:transparent;color:var(--fg);border-radius:99px;padding:8px 14px;font-family:inherit;font-size:14px;cursor:pointer}
+.chip.on{background:var(--accent);color:var(--accentfg);border-color:var(--accent)}
+.tools{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+.tools input,.tools select{font-family:inherit;font-size:14px;padding:11px 12px;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);color:var(--fg);min-width:0}
+.tools input{flex:1 1 160px}
+.pdp{display:grid;grid-template-columns:1fr;gap:20px;padding-top:18px}
+.pdp .gal img{width:100%;border-radius:var(--radius);object-fit:cover;aspect-ratio:3/4}
+.pdp h1{font-size:24px;margin:0 0 8px;line-height:1.3}
+.pdp .price{font-size:26px}
+.opt{margin:16px 0}
+.opt .lbl{font-size:13px;color:var(--muted);margin-bottom:8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt-btn{border:1px solid var(--line);background:transparent;color:var(--fg);border-radius:8px;padding:9px 14px;font-family:inherit;font-size:14px;cursor:pointer}
+.opt-btn.on{border-color:var(--accent);background:var(--accent);color:var(--accentfg)}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.qty button{width:40px;height:44px;border:0;background:transparent;font-size:18px;cursor:pointer;color:var(--fg)}
+.qty span{min-width:40px;text-align:center;font-weight:700}
+.trust{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0}
+.trust div{font-size:13px;color:var(--muted)}
+.trust b{display:block;color:var(--fg);font-size:14px;margin-bottom:2px}
+.rows{display:flex;flex-direction:column;gap:12px}
+.row{display:grid;grid-template-columns:82px 1fr;gap:12px;align-items:center;border:1px solid var(--line);border-radius:var(--radius);padding:10px;background:var(--panel)}
+.row img{width:82px;height:100px;object-fit:cover;border-radius:8px}
+.row .t{font-weight:600;font-size:14px}
+.row .m{font-size:12px;color:var(--muted);margin-top:2px}
+.row .end{margin-inline-start:auto;display:flex;align-items:center;gap:10px}
+.link{background:none;border:0;color:var(--muted);font-family:inherit;font-size:13px;cursor:pointer;text-decoration:underline;padding:0}
+.summary{border:1px solid var(--line);border-radius:var(--radius);padding:16px;background:var(--panel)}
+.summary .l{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin:8px 0}
+.summary .l.total{color:var(--fg);font-weight:800;font-size:18px;border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+form .f{margin-bottom:14px}
+form label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+form input,form textarea,form select{width:100%;font-family:inherit;font-size:15px;padding:13px 14px;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);color:var(--fg)}
+.cod{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--accent);border-radius:var(--radius);padding:14px;margin:6px 0 18px;background:color-mix(in srgb,var(--accent) 7%,transparent)}
+.cod b{font-size:14px}
+.cod p{margin:2px 0 0;font-size:12.5px;color:var(--muted)}
+.note{font-size:12px;color:var(--muted);margin-top:10px}
+.done{text-align:center;padding:40px 0}
+.done .big{font-size:44px}
+.done h2{font-size:24px;margin:10px 0}
+footer.site{border-top:1px solid var(--line);margin-top:30px;padding:26px 0;font-size:13px;color:var(--muted)}
+footer.site .fgrid{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between}
+footer.site b{color:var(--fg)}
+@media(min-width:760px){
+ nav.main{display:flex}
+ .hero-in{grid-template-columns:1.05fr 1fr;align-items:stretch}
+ .hero-copy{padding:64px 16px}
+ .hero h1{font-size:46px}
+ .hero-img{height:100%;min-height:420px}
+ .cats{grid-template-columns:repeat(4,1fr)}
+ .grid{grid-template-columns:repeat(4,1fr);gap:18px}
+ .cat img{height:200px}
+ .pdp{grid-template-columns:1fr 1fr;gap:34px}
+ .trust{grid-template-columns:repeat(4,1fr)}
+ .row{grid-template-columns:100px 1fr auto}
+ .row img{width:100px;height:124px}
+ .checkout-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:start}
+}
+</style>
+<style>:root{--bg:#fdfaf7;--panel:#ffffff;--fg:#241f1c;--muted:#7c6f66;--accent:#8c5a3c;--accentfg:#ffffff;--line:#e8dcd2;--radius:6px}</style>
+</head>
+<body data-page="cart">
+<header class="top"><div class="wrap topbar">
+  <a class="brand" href="index.html">نُوار<small>أزياء نسائية</small></a>
+  <nav class="main">
+    <a href="index.html">الرئيسية</a>
+    <a href="shop.html">المتجر</a>
+    <a href="shop.html?cat=dresses">فساتين</a><a href="shop.html?cat=tops">توبات وبلوزات</a><a href="shop.html?cat=denim">بناطيل وجينز</a>
+  </nav>
+  <div class="top-actions">
+    <a class="cart-link" href="cart.html">السلة<span class="badge" data-count style="display:none">0</span></a>
+  </div>
+</div></header>
+<main id="app"></main>
+<footer class="site"><div class="wrap">
+  <div class="fgrid">
+    <div><b>نُوار</b><div>أزياء نسائية — الدفع عند الاستلام وتوصيل لكل محافظات مصر.</div></div>
+    <div><b>الطلب والتوصيل</b><div>التوصيل من ٢ لـ ٤ أيام عمل · شحن ٣٠ ج.م · مجانًا فوق ١٥٠٠ ج.م</div></div>
+    <div><b>الاستبدال</b><div>استبدال أو إرجاع خلال ١٤ يوم من الاستلام لو المنتج بحالته.</div></div>
+  </div>
+  <div style="margin-top:18px;font-size:12px">© 2026 نُوار — كل الحقوق محفوظة. الأسعار بالجنيه المصري.</div>
+</div></footer>
+<script>window.STORE={"slug": "nuwar", "brand": "نُوار", "tag": "أزياء نسائية", "email": "martinahamdy12@gmail.com", "phone": "201000000002", "theme": {"bg": "#fdfaf7", "panel": "#ffffff", "fg": "#241f1c", "muted": "#7c6f66", "accent": "#8c5a3c", "accentfg": "#ffffff", "line": "#e8dcd2", "radius": "6px"}, "hero": {"img": "women dress", "kicker": "تشكيلة جديدة", "h1": "أناقة هادية… على راحتك", "p": "فساتين، توبات وبناطيل بقصّات مدروسة وخامات تتنفس — من غير ما تدفعي أكتر من اللازم.", "cta": "شوفي التشكيلة"}, "heroImg": "8306365", "cats": [{"key": "dresses", "label": "فساتين", "img": "8619007"}, {"key": "tops", "label": "توبات وبلوزات", "img": "8619007"}, {"key": "denim", "label": "بناطيل وجينز", "img": "10133278"}, {"key": "outer", "label": "جواكيت وبلاطي", "img": "19133986"}]};
+window.PRODUCTS=[{"id": "dresses-01", "t": "فستان ميدي بحمالات", "p": 3155, "o": 0, "c": "dresses", "s": ["XS", "S", "M", "L", "XL"], "cl": ["بيج", "أسود", "روزي", "أزرق فاتح", "أخضر"], "img": "8306365", "d": "قصّة ميدي ناعمة بتبرز القوام، خامة بتتدلق بشكل جميل."}, {"id": "dresses-02", "t": "فستان ساتان ميدي", "p": 3285, "o": 4685, "c": "dresses", "s": ["XS", "S", "M", "L", "XL"], "cl": ["بيج", "أسود", "روزي", "أزرق فاتح", "أخضر"], "img": "8619007", "d": "ساتان بلمعة هادية، مناسب للخروج والمناسبات."}, {"id": "dresses-03", "t": "فستان طويل بحزام", "p": 2325, "o": 2905, "c": "dresses", "s": ["XS", "S", "M", "L", "XL"], "cl": ["بيج", "أسود", "روزي", "أزرق فاتح", "أخضر"], "img": "14693247", "d": "قماش خفيف مريح في الحر مع بطانة داخلية."}, {"id": "dresses-04", "t": "فستان صيفي مطبوع", "p": 2895, "o": 3545, "c": "dresses", "s": ["XS", "S", "M", "L", "XL"], "cl": ["بيج", "أسود", "روزي", "أزرق فاتح", "أخضر"], "img": "7202800", "d": "حزام وسط بيحدد الوسط، وسحاب خلفي مخفي."}, {"id": "dresses-05", "t": "فستان بأكمام منفوشة", "p": 2715, "o": 0, "c": "dresses", "s": ["XS", "S", "M", "L", "XL"], "cl": ["بيج", "أسود", "روزي", "أزرق فاتح", "أخضر"], "img": "34519173", "d": "قصّة ميدي ناعمة بتبرز القوام، خامة بتتدلق بشكل جميل."}, {"id": "dresses-06", "t": "فستان سواريه ميدي", "p": 2155, "o": 0, "c": "dresses", "s": ["XS", "S", "M", "L", "XL"], "cl": ["بيج", "أسود", "روزي", "أزرق فاتح", "أخضر"], "img": "36311379", "d": "ساتان بلمعة هادية، مناسب للخروج والمناسبات."}, {"id": "dresses-07", "t": "فستان ميدي بحمالات", "p": 3935, "o": 0, "c": "dresses", "s": ["XS", "S", "M", "L", "XL"], "cl": ["بيج", "أسود", "روزي", "أزرق فاتح", "أخضر"], "img": "9936328", "d": "قماش خفيف مريح في الحر مع بطانة داخلية."}, {"id": "dresses-08", "t": "فستان ساتان ميدي", "p": 3385, "o": 0, "c": "dresses", "s": ["XS", "S", "M", "L", "XL"], "cl": ["بيج", "أسود", "روزي", "أزرق فاتح", "أخضر"], "img": "41370516", "d": "حزام وسط بيحدد الوسط، وسحاب خلفي مخفي."}, {"id": "dresses-09", "t": "فستان طويل بحزام", "p": 3215, "o": 3815, "c": "dresses", "s": ["XS", "S", "M", "L", "XL"], "cl": ["بيج", "أسود", "روزي", "أزرق فاتح", "أخضر"], "img": "31772344", "d": "قصّة ميدي ناعمة بتبرز القوام، خامة بتتدلق بشكل جميل."}, {"id": "dresses-10", "t": "فستان صيفي مطبوع", "p": 1885, "o": 0, "c": "dresses", "s": ["XS", "S", "M", "L", "XL"], "cl": ["بيج", "أسود", "روزي", "أزرق فاتح", "أخضر"], "img": "36730419", "d": "ساتان بلمعة هادية، مناسب للخروج والمناسبات."}, {"id": "dresses-11", "t": "فستان بأكمام منفوشة", "p": 3495, "o": 0, "c": "dresses", "s": ["XS", "S", "M", "L", "XL"], "cl": ["بيج", "أسود", "روزي", "أزرق فاتح", "أخضر"], "img": "32250800", "d": "قماش خفيف مريح في الحر مع بطانة داخلية."}, {"id": "dresses-12", "t": "فستان سواريه ميدي", "p": 1895, "o": 0, "c": "dresses", "s": ["XS", "S", "M", "L", "XL"], "cl": ["بيج", "أسود", "روزي", "أزرق فاتح", "أخضر"], "img": "28405815", "d": "حزام وسط بيحدد الوسط، وسحاب خلفي مخفي."}, {"id": "dresses-13", "t": "فستان ميدي بحمالات", "p": 2975, "o": 0, "c": "dresses", "s": ["XS", "S", "M", "L", "XL"], "cl": ["بيج", "أسود", "روزي", "أزرق فاتح", "أخضر"], "img": "29451035", "d": "قصّة ميدي ناعمة بتبرز القوام، خامة بتتدلق بشكل جميل."}, {"id": "dresses-14", "t": "فستان ساتان ميدي", "p": 2595, "o": 0, "c": "dresses", "s": ["XS", "S", "M", "L", "XL"], "cl": ["بيج", "أسود", "روزي", "أزرق فاتح", "أخضر"], "img": "14108017", "d": "ساتان بلمعة هادية، مناسب للخروج والمناسبات."}, {"id": "dresses-15", "t": "فستان طويل بحزام", "p": 2025, "o": 0, "c": "dresses", "s": ["XS", "S", "M", "L", "XL"], "cl": ["بيج", "أسود", "روزي", "أزرق فاتح", "أخضر"], "img": "6879815", "d": "قماش خفيف مريح في الحر مع بطانة داخلية."}, {"id": "dresses-16", "t": "فستان صيفي مطبوع", "p": 3575, "o": 0, "c": "dresses", "s": ["XS", "S", "M", "L", "XL"], "cl": ["بيج", "أسود", "روزي", "أزرق فاتح", "أخضر"], "img": "8386664", "d": "حزام وسط بيحدد الوسط، وسحاب خلفي مخفي."}, {"id": "tops-01", "t": "توب ساتان بأكمام", "p": 1595, "o": 0, "c": "tops", "s": ["XS", "S", "M", "L"], "cl": ["أبيض", "بيج", "أسود", "وردي", "أزرق"], "img": "5665388", "d": "خامة ساتان ناعمة، ينفع مع بنطلون أو جيبة."}, {"id": "tops-02", "t": "بلوزة كتان", "p": 1645, "o": 0, "c": "tops", "s": ["XS", "S", "M", "L"], "cl": ["أبيض", "بيج", "أسود", "وردي", "أزرق"], "img": "14428671", "d": "كتان طبيعي بيدي إحساس خفيف ومريح في الصيف."}, {"id": "tops-03", "t": "توب محبوك", "p": 1225, "o": 0, "c": "tops", "s": ["XS", "S", "M", "L"], "cl": ["أبيض", "بيج", "أسود", "وردي", "أزرق"], "img": "5618175", "d": "تفاصيل محبوكة بتميّز اللوك، مقاس مريح."}, {"id": "tops-04", "t": "قميص قطني أوفرسايز", "p": 1745, "o": 0, "c": "tops", "s": ["XS", "S", "M", "L"], "cl": ["أبيض", "بيج", "أسود", "وردي", "أزرق"], "img": "11735074", "d": "قطن ناعم بقصّة واسعة، سهلة التنسيق."}, {"id": "tops-05", "t": "توب كورسيه", "p": 1285, "o": 0, "c": "tops", "s": ["XS", "S", "M", "L"], "cl": ["أبيض", "بيج", "أسود", "وردي", "أزرق"], "img": "28943474", "d": "خامة ساتان ناعمة، ينفع مع بنطلون أو جيبة."}, {"id": "tops-06", "t": "توب ساتان بأكمام", "p": 1715, "o": 0, "c": "tops", "s": ["XS", "S", "M", "L"], "cl": ["أبيض", "بيج", "أسود", "وردي", "أزرق"], "img": "10133278", "d": "كتان طبيعي بيدي إحساس خفيف ومريح في الصيف."}, {"id": "tops-07", "t": "بلوزة كتان", "p": 1485, "o": 0, "c": "tops", "s": ["XS", "S", "M", "L"], "cl": ["أبيض", "بيج", "أسود", "وردي", "أزرق"], "img": "13915356", "d": "تفاصيل محبوكة بتميّز اللوك، مقاس مريح."}, {"id": "tops-08", "t": "توب محبوك", "p": 1445, "o": 0, "c": "tops", "s": ["XS", "S", "M", "L"], "cl": ["أبيض", "بيج", "أسود", "وردي", "أزرق"], "img": "37420545", "d": "قطن ناعم بقصّة واسعة، سهلة التنسيق."}, {"id": "tops-09", "t": "قميص قطني أوفرسايز", "p": 965, "o": 0, "c": "tops", "s": ["XS", "S", "M", "L"], "cl": ["أبيض", "بيج", "أسود", "وردي", "أزرق"], "img": "36031634", "d": "خامة ساتان ناعمة، ينفع مع بنطلون أو جيبة."}, {"id": "tops-10", "t": "توب كورسيه", "p": 1835, "o": 0, "c": "tops", "s": ["XS", "S", "M", "L"], "cl": ["أبيض", "بيج", "أسود", "وردي", "أزرق"], "img": "16654243", "d": "كتان طبيعي بيدي إحساس خفيف ومريح في الصيف."}, {"id": "tops-11", "t": "توب ساتان بأكمام", "p": 1585, "o": 0, "c": "tops", "s": ["XS", "S", "M", "L"], "cl": ["أبيض", "بيج", "أسود", "وردي", "أزرق"], "img": "17459749", "d": "تفاصيل محبوكة بتميّز اللوك، مقاس مريح."}, {"id": "tops-12", "t": "بلوزة كتان", "p": 1595, "o": 0, "c": "tops", "s": ["XS", "S", "M", "L"], "cl": ["أبيض", "بيج", "أسود", "وردي", "أزرق"], "img": "14243326", "d": "قطن ناعم بقصّة واسعة، سهلة التنسيق."}, {"id": "tops-13", "t": "توب محبوك", "p": 1305, "o": 0, "c": "tops", "s": ["XS", "S", "M", "L"], "cl": ["أبيض", "بيج", "أسود", "وردي", "أزرق"], "img": "10324419", "d": "خامة ساتان ناعمة، ينفع مع بنطلون أو جيبة."}, {"id": "tops-14", "t": "قميص قطني أوفرسايز", "p": 965, "o": 0, "c": "tops", "s": ["XS", "S", "M", "L"], "cl": ["أبيض", "بيج", "أسود", "وردي", "أزرق"], "img": "38509773", "d": "كتان طبيعي بيدي إحساس خفيف ومريح في الصيف."}, {"id": "denim-01", "t": "جينز عالي الوسط", "p": 1125, "o": 0, "c": "denim", "s": ["24", "26", "28", "30", "32"], "cl": ["أزرق", "أسود", "أوف وايت", "بيج"], "img": "5196914", "d": "جينز عالي الوسط بيطوّل القامة، خامة دنيم مرنة."}, {"id": "denim-02", "t": "بنطلون واسع بخصر مرتفع", "p": 1625, "o": 2215, "c": "denim", "s": ["24", "26", "28", "30", "32"], "cl": ["أزرق", "أسود", "أوف وايت", "بيج"], "img": "10341113", "d": "قصّة واسعة مريحة، مناسبة للجامعة والخروج."}, {"id": "denim-03", "t": "جينز مستقيم كلاسيك", "p": 1645, "o": 0, "c": "denim", "s": ["24", "26", "28", "30", "32"], "cl": ["أزرق", "أسود", "أوف وايت", "بيج"], "img": "5168531", "d": "دنيم ثقيل بلون ثابت مش بيبهت."}, {"id": "denim-04", "t": "بنطلون قماش مقلم", "p": 2105, "o": 2485, "c": "denim", "s": ["24", "26", "28", "30", "32"], "cl": ["أزرق", "أسود", "أوف وايت", "بيج"], "img": "29015875", "d": "خامة قطنية مريحة بقصّة أنيقة."}, {"id": "denim-05", "t": "جيبة ميدي دنيم", "p": 1425, "o": 0, "c": "denim", "s": ["24", "26", "28", "30", "32"], "cl": ["أزرق", "أسود", "أوف وايت", "بيج"], "img": "1158623", "d": "جينز عالي الوسط بيطوّل القامة، خامة دنيم مرنة."}, {"id": "denim-06", "t": "جينز عالي الوسط", "p": 1315, "o": 1865, "c": "denim", "s": ["24", "26", "28", "30", "32"], "cl": ["أزرق", "أسود", "أوف وايت", "بيج"], "img": "3873012", "d": "قصّة واسعة مريحة، مناسبة للجامعة والخروج."}, {"id": "denim-07", "t": "بنطلون واسع بخصر مرتفع", "p": 1825, "o": 0, "c": "denim", "s": ["24", "26", "28", "30", "32"], "cl": ["أزرق", "أسود", "أوف وايت", "بيج"], "img": "2245035", "d": "دنيم ثقيل بلون ثابت مش بيبهت."}, {"id": "denim-08", "t": "جينز مستقيم كلاسيك", "p": 2075, "o": 2815, "c": "denim", "s": ["24", "26", "28", "30", "32"], "cl": ["أزرق", "أسود", "أوف وايت", "بيج"], "img": "20441555", "d": "خامة قطنية مريحة بقصّة أنيقة."}, {"id": "denim-09", "t": "بنطلون قماش مقلم", "p": 1315, "o": 0, "c": "denim", "s": ["24", "26", "28", "30", "32"], "cl": ["أزرق", "أسود", "أوف وايت", "بيج"], "img": "17720441", "d": "جينز عالي الوسط بيطوّل القامة، خامة دنيم مرنة."}, {"id": "denim-10", "t": "جيبة ميدي دنيم", "p": 1985, "o": 0, "c": "denim", "s": ["24", "26", "28", "30", "32"], "cl": ["أزرق", "أسود", "أوف وايت", "بيج"], "img": "12363299", "d": "قصّة واسعة مريحة، مناسبة للجامعة والخروج."}, {"id": "denim-11", "t": "جينز عالي الوسط", "p": 2065, "o": 0, "c": "denim", "s": ["24", "26", "28", "30", "32"], "cl": ["أزرق", "أسود", "أوف وايت", "بيج"], "img": "32129522", "d": "دنيم ثقيل بلون ثابت مش بيبهت."}, {"id": "denim-12", "t": "بنطلون واسع بخصر مرتفع", "p": 1735, "o": 2105, "c": "denim", "s": ["24", "26", "28", "30", "32"], "cl": ["أزرق", "أسود", "أوف وايت", "بيج"], "img": "17515363", "d": "خامة قطنية مريحة بقصّة أنيقة."}, {"id": "denim-13", "t": "جينز مستقيم كلاسيك", "p": 1645, "o": 0, "c": "denim", "s": ["24", "26", "28", "30", "32"], "cl": ["أزرق", "أسود", "أوف وايت", "بيج"], "img": "5734616", "d": "جينز عالي الوسط بيطوّل القامة، خامة دنيم مرنة."}, {"id": "denim-14", "t": "بنطلون قماش مقلم", "p": 2025, "o": 0, "c": "denim", "s": ["24", "26", "28", "30", "32"], "cl": ["أزرق", "أسود", "أوف وايت", "بيج"], "img": "39457754", "d": "قصّة واسعة مريحة، مناسبة للجامعة والخروج."}, {"id": "outer-01", "t": "بلاطي ميدي مبطن", "p": 3225, "o": 3945, "c": "outer", "s": ["XS", "S", "M", "L"], "cl": ["بيج", "أسود", "كريمي", "زيتي"], "img": "19133986", "d": "قصّة ميدي أنيقة تنفع للعمل والخروج."}, {"id": "outer-02", "t": "جاكيت كتان خفيف", "p": 2525, "o": 3125, "c": "outer", "s": ["XS", "S", "M", "L"], "cl": ["بيج", "أسود", "كريمي", "زيتي"], "img": "35145903", "d": "كتان خفيف مناسب للجو المصري."}, {"id": "outer-03", "t": "كارديجان محبوك", "p": 2475, "o": 0, "c": "outer", "s": ["XS", "S", "M", "L"], "cl": ["بيج", "أسود", "كريمي", "زيتي"], "img": "7653719", "d": "محبوك ناعم دافي بدون تقل."}, {"id": "outer-04", "t": "جاكيت دنيم", "p": 2585, "o": 3635, "c": "outer", "s": ["XS", "S", "M", "L"], "cl": ["بيج", "أسود", "كريمي", "زيتي"], "img": "31809948", "d": "ستايل كلاسيك سهل التنسيق مع أي لوك."}, {"id": "outer-05", "t": "كاب مبطن", "p": 3265, "o": 0, "c": "outer", "s": ["XS", "S", "M", "L"], "cl": ["بيج", "أسود", "كريمي", "زيتي"], "img": "32836908", "d": "قصّة ميدي أنيقة تنفع للعمل والخروج."}, {"id": "outer-06", "t": "بلاطي ميدي مبطن", "p": 1995, "o": 2815, "c": "outer", "s": ["XS", "S", "M", "L"], "cl": ["بيج", "أسود", "كريمي", "زيتي"], "img": "30916976", "d": "كتان خفيف مناسب للجو المصري."}, {"id": "outer-07", "t": "جاكيت كتان خفيف", "p": 1955, "o": 0, "c": "outer", "s": ["XS", "S", "M", "L"], "cl": ["بيج", "أسود", "كريمي", "زيتي"], "img": "40614905", "d": "محبوك ناعم دافي بدون تقل."}, {"id": "outer-08", "t": "كارديجان محبوك", "p": 2695, "o": 3755, "c": "outer", "s": ["XS", "S", "M", "L"], "cl": ["بيج", "أسود", "كريمي", "زيتي"], "img": "8875503", "d": "ستايل كلاسيك سهل التنسيق مع أي لوك."}, {"id": "outer-09", "t": "جاكيت دنيم", "p": 1925, "o": 2505, "c": "outer", "s": ["XS", "S", "M", "L"], "cl": ["بيج", "أسود", "كريمي", "زيتي"], "img": "7959806", "d": "قصّة ميدي أنيقة تنفع للعمل والخروج."}, {"id": "outer-10", "t": "كاب مبطن", "p": 1925, "o": 0, "c": "outer", "s": ["XS", "S", "M", "L"], "cl": ["بيج", "أسود", "كريمي", "زيتي"], "img": "40070436", "d": "كتان خفيف مناسب للجو المصري."}, {"id": "outer-11", "t": "بلاطي ميدي مبطن", "p": 2225, "o": 2645, "c": "outer", "s": ["XS", "S", "M", "L"], "cl": ["بيج", "أسود", "كريمي", "زيتي"], "img": "7587809", "d": "محبوك ناعم دافي بدون تقل."}];
+</script>
+<script>/* storefront app */
+const S = window.STORE, P = window.PRODUCTS;
+const CUR = 'ج.م';
+const money = n => n.toLocaleString('en-US') + ' ' + CUR;
+const byId = id => P.find(p => p.id === id);
+const CART_KEY = 'cart_' + S.slug;
+const catLabel = k => (S.cats.find(c => c.key === k) || {}).label || '';
+const IMG = (id, w) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=${w || 900}`;
+
+function getCart() { try { return JSON.parse(localStorage.getItem(CART_KEY)) || []; } catch (e) { return []; } }
+function setCart(c) { localStorage.setItem(CART_KEY, JSON.stringify(c)); paintBadge(); }
+function addToCart(id, size, color, qty) {
+  const c = getCart();
+  const key = id + '|' + (size || '') + '|' + (color || '');
+  const f = c.find(x => x.k === key);
+  if (f) f.q += qty || 1; else c.push({ k: key, id, size, color, q: qty || 1 });
+  setCart(c);
+}
+function cartCount() { return getCart().reduce((a, x) => a + x.q, 0); }
+function cartTotal() { return getCart().reduce((a, x) => a + (byId(x.id) ? byId(x.id).p : 0) * x.q, 0); }
+function paintBadge() {
+  document.querySelectorAll('[data-count]').forEach(el => { const n = cartCount(); el.textContent = n; el.style.display = n ? 'inline-block' : 'none'; });
+}
+function el(html) { const d = document.createElement('div'); d.innerHTML = html.trim(); return d.firstElementChild; }
+
+function card(p) {
+  const off = p.o ? Math.round((1 - p.p / p.o) * 100) : 0;
+  return `<a class="card" href="product.html?p=${p.id}">
+    <div class="ph">${p.img ? `<img loading="lazy" src="${IMG(p.img, 600)}" alt="${p.t}">` : ''}${off ? `<span class="tag">-${off}%</span>` : ''}</div>
+    <div class="info"><div class="nm">${p.t}</div>
+    <div class="price">${money(p.p)}${p.o ? `<s>${money(p.o)}</s>` : ''}</div>
+    <div class="sizes">${catLabel(p.c)}${p.s.length ? ' · ' + p.s.slice(0, 4).join(' / ') : ''}</div></div></a>`;
+}
+function grid(list) { return `<div class="grid">${list.map(card).join('')}</div>`; }
+
+function homeView() {
+  const feat = P.filter(p => p.o).slice(0, 8);
+  const best = (feat.length >= 4 ? feat : P.slice(0, 8));
+  return `
+  <section class="hero" style="padding:0"><div class="hero-in">
+    <div class="hero-copy"><div class="kicker">${S.tag}</div><h1>${S.hero.h1}</h1><p>${S.hero.p}</p>
+    <a class="btn" href="shop.html">${S.hero.cta}</a></div>
+    <img class="hero-img" src="${IMG(S.heroImg, 1100)}" alt="${S.brand}">
+  </div></section>
+  <div class="wrap"><section><div class="sec-head"><h2>تسوّق حسب القسم</h2><a href="shop.html">كل المنتجات</a></div>
+    <div class="cats">${S.cats.map(c => `<a class="cat" href="shop.html?cat=${c.key}">${c.img ? `<img loading="lazy" src="${IMG(c.img, 500)}" alt="${c.label}">` : ''}<b>${c.label}</b></a>`).join('')}</div></section>
+  <section><div class="sec-head"><h2>الأكثر مبيعاً</h2><a href="shop.html">اتفرج على الكل</a></div>${grid(best)}</section>
+  <section><div class="trust">
+    <div><b>دفع عند الاستلام</b>تدفع لما الأوردر يوصلك</div>
+    <div><b>توصيل لكل المحافظات</b>من ٢ لـ ٤ أيام عمل</div>
+    <div><b>استبدال خلال ١٤ يوم</b>لو المقاس مش مناسب</div>
+    <div><b>دعم على واتساب</b>بنرد على استفساراتك بسرعة</div>
+  </div></section>
+  <section><div class="sec-head"><h2>${P.length} منتج في المتجر</h2><a href="shop.html">شوف التشكيلة</a></div>${grid(P.slice(8, 16))}</section></div>`;
+}
+
+function shopView() {
+  const q = new URLSearchParams(location.search);
+  const active = q.get('cat') || 'all';
+  return `<div class="wrap"><section>
+    <div class="sec-head"><h2>${active === 'all' ? 'كل المنتجات' : catLabel(active)}</h2><span style="font-size:13px;color:var(--muted)">${P.length} منتج</span></div>
+    <div class="chips">${['all'].concat(S.cats.map(c => c.key)).map(k => `<a class="chip ${k === active ? 'on' : ''}" href="shop.html${k === 'all' ? '' : '?cat=' + k}">${k === 'all' ? 'الكل' : catLabel(k)}</a>`).join('')}</div>
+    <div class="tools"><input id="q" placeholder="دوّر على منتج…" aria-label="بحث"><select id="sort" aria-label="ترتيب"><option value="n">الأحدث</option><option value="pl">السعر: من الأقل</option><option value="ph">السعر: من الأعلى</option></select></div>
+    <div id="list"></div></section></div>`;
+}
+function shopPaint() {
+  const q = new URLSearchParams(location.search);
+  const cat = q.get('cat') || 'all';
+  const term = (document.getElementById('q').value || '').trim();
+  const sort = document.getElementById('sort').value;
+  let list = P.filter(p => (cat === 'all' || p.c === cat) && (!term || p.t.includes(term) || catLabel(p.c).includes(term)));
+  if (sort === 'pl') list = list.slice().sort((a, b) => a.p - b.p);
+  if (sort === 'ph') list = list.slice().sort((a, b) => b.p - a.p);
+  document.getElementById('list').innerHTML = list.length ? grid(list) : '<p style="color:var(--muted)">مفيش نتايج مطابقة. جرّب كلمة تانية.</p>';
+}
+
+function productView() {
+  const id = new URLSearchParams(location.search).get('p');
+  const p = byId(id) || P[0];
+  const off = p.o ? Math.round((1 - p.p / p.o) * 100) : 0;
+  const related = P.filter(x => x.c === p.c && x.id !== p.id).slice(0, 4);
+  return `<div class="wrap"><div class="pdp">
+    <div class="gal">${p.img ? `<img src="${IMG(p.img, 1000)}" alt="${p.t}">` : ''}</div>
+    <div>
+      <div class="kicker">${catLabel(p.c)}</div>
+      <h1>${p.t}</h1>
+      <div class="price">${money(p.p)}${p.o ? `<s>${money(p.o)}</s>` : ''}${off ? ` <span style="color:var(--accent);font-size:14px">وفّر ${off}%</span>` : ''}</div>
+      <p style="color:var(--muted);margin:14px 0 0">${p.d}</p>
+      ${p.s.length ? `<div class="opt"><div class="lbl">المقاس</div><div class="opts" id="sizes">${p.s.map((s, i) => `<button class="opt-btn ${i === 0 ? 'on' : ''}" data-v="${s}">${s}</button>`).join('')}</div></div>` : ''}
+      ${p.cl.length ? `<div class="opt"><div class="lbl">اللون</div><div class="opts" id="colors">${p.cl.map((c, i) => `<button class="opt-btn ${i === 0 ? 'on' : ''}" data-v="${c}">${c}</button>`).join('')}</div></div>` : ''}
+      <div class="opt"><div class="lbl">الكمية</div><div class="qty"><button id="minus">−</button><span id="qty">1</span><button id="plus">+</button></div></div>
+      <button class="btn wide" id="buy">اشتري الآن · دفع عند الاستلام</button>
+      <button class="btn ghost wide" id="add" style="margin-top:10px">أضف للسلة</button>
+      <div class="note">الشحن ٣٠ ج.م — مجانًا للأوردرات فوق ١٥٠٠ ج.م. الاستبدال متاح خلال ١٤ يوم.</div>
+    </div></div>
+    <section><div class="sec-head"><h2>ممكن يعجبك كمان</h2><a href="shop.html?cat=${p.c}">كل ${catLabel(p.c)}</a></div>${grid(related)}</section></div>`;
+}
+function productWire(p) {
+  let size = p.s[0] || '', color = p.cl[0] || '', qty = 1;
+  const pick = (boxId, set) => { const box = document.getElementById(boxId); if (!box) return; box.addEventListener('click', e => { const b = e.target.closest('.opt-btn'); if (!b) return; [...box.children].forEach(x => x.classList.remove('on')); b.classList.add('on'); set(b.dataset.v); }); };
+  pick('sizes', v => size = v); pick('colors', v => color = v);
+  document.getElementById('plus').onclick = () => { qty = Math.min(9, qty + 1); document.getElementById('qty').textContent = qty; };
+  document.getElementById('minus').onclick = () => { qty = Math.max(1, qty - 1); document.getElementById('qty').textContent = qty; };
+  document.getElementById('add').onclick = () => { addToCart(p.id, size, color, qty); location.href = 'cart.html'; };
+  document.getElementById('buy').onclick = () => { addToCart(p.id, size, color, qty); location.href = 'checkout.html'; };
+}
+
+function cartView() {
+  const c = getCart();
+  if (!c.length) return `<div class="wrap"><div class="done"><div class="big">🛒</div><h2>السلة فاضية</h2><p style="color:var(--muted)">اختار اللي يعجبك من التشكيلة وابدأ التسوق.</p><a class="btn" href="shop.html">اتفرج على المنتجات</a></div></div>`;
+  const sub = cartTotal(), ship = sub >= 1500 ? 0 : 30;
+  return `<div class="wrap"><section><div class="sec-head"><h2>سلة المشتريات</h2><span style="font-size:13px;color:var(--muted)">${cartCount()} قطعة</span></div>
+  <div class="checkout-grid"><div class="rows">${c.map(x => { const p = byId(x.id); if (!p) return ''; return `<div class="row"><img src="${IMG(p.img, 300)}" alt="${p.t}"><div><div class="t">${p.t}</div><div class="m">${[x.size, x.color].filter(Boolean).join(' · ')}</div><div class="m">${money(p.p)} × ${x.q}</div></div>
+  <div class="end"><div class="qty"><button data-dec="${x.k}">−</button><span>${x.q}</span><button data-inc="${x.k}">+</button></div><button class="link" data-del="${x.k}">حذف</button></div></div>`; }).join('')}</div>
+  <div class="summary"><div class="l"><span>الإجمالي الفرعي</span><span>${money(sub)}</span></div><div class="l"><span>الشحن</span><span>${ship ? money(ship) : 'مجاني'}</span></div><div class="l total"><span>الإجمالي</span><span>${money(sub + ship)}</span></div>
+  <a class="btn wide" href="checkout.html" style="margin-top:14px">إتمام الطلب</a><div class="note">الدفع عند الاستلام — مفيش دفع أونلاين.</div></div></div></section></div>`;
+}
+function cartWire() {
+  document.addEventListener('click', e => {
+    const inc = e.target.closest('[data-inc]'), dec = e.target.closest('[data-dec]'), del = e.target.closest('[data-del]');
+    if (!inc && !dec && !del) return;
+    const c = getCart();
+    const key = (inc || dec || del).dataset.inc || (inc || dec || del).dataset.dec || (inc || dec || del).dataset.del;
+    const it = c.find(x => x.k === key); if (!it) return;
+    if (inc) it.q = Math.min(9, it.q + 1);
+    if (dec) it.q -= 1;
+    if (del) it.q = 0;
+    setCart(c.filter(x => x.q > 0));
+    render();
+  });
+}
+
+function checkoutView() {
+  const c = getCart();
+  if (!c.length) return `<div class="wrap"><div class="done"><h2>مفيش حاجة في السلة</h2><a class="btn" href="shop.html">اتفرج على المنتجات</a></div></div>`;
+  const sub = cartTotal(), ship = sub >= 1500 ? 0 : 30;
+  return `<div class="wrap"><section><div class="sec-head"><h2>إتمام الطلب</h2></div><div class="checkout-grid">
+  <form id="order">
+    <div class="f"><label for="name">الاسم بالكامل</label><input id="name" required placeholder="مثال: مروان أحمد"></div>
+    <div class="f"><label for="phone">رقم الموبايل</label><input id="phone" required inputmode="tel" placeholder="01xxxxxxxxx"></div>
+    <div class="f"><label for="gov">المحافظة</label><input id="gov" required placeholder="مثال: القاهرة"></div>
+    <div class="f"><label for="addr">العنوان بالتفصيل</label><textarea id="addr" rows="3" required placeholder="الشارع، رقم العمارة، الدور، علامة مميزة"></textarea></div>
+    <div class="f"><label for="notes">ملاحظات (اختياري)</label><input id="notes" placeholder="وقت مناسب للتوصيل أو أي تفاصيل"></div>
+    <div class="cod"><span>💵</span><div><b>الدفع عند الاستلام</b><p>هتدفع كاش للمندوب لما الأوردر يوصلك. مفيش دفع أونلاين ولا بيانات كارت.</p></div></div>
+    <button class="btn wide" type="submit" id="submitBtn">تأكيد الطلب</button>
+    <div class="note" id="err" style="color:#c0392b"></div>
+  </form>
+  <div class="summary"><b style="font-size:15px">ملخص الأوردر</b>
+    ${c.map(x => { const p = byId(x.id); return `<div class="l"><span>${p.t} × ${x.q}</span><span>${money(p.p * x.q)}</span></div>`; }).join('')}
+    <div class="l"><span>الشحن</span><span>${ship ? money(ship) : 'مجاني'}</span></div>
+    <div class="l total"><span>الإجمالي</span><span>${money(sub + ship)}</span></div></div>
+  </div></section></div>`;
+}
+function checkoutWire() {
+  const form = document.getElementById('order'); if (!form) return;
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const gov = document.getElementById('gov').value.trim();
+    const addr = document.getElementById('addr').value.trim();
+    const notes = document.getElementById('notes').value.trim();
+    const err = document.getElementById('err');
+    if (!/^01[0125]\d{8}$/.test(phone.replace(/\s/g, ''))) { err.textContent = 'رقم الموبايل مش صح — اكتبه بالشكل 01xxxxxxxxx'; return; }
+    if (name.length < 3 || addr.length < 8) { err.textContent = 'راجع الاسم والعنوان'; return; }
+    const c = getCart(), sub = cartTotal(), ship = sub >= 1500 ? 0 : 30;
+    const items = c.map(x => { const p = byId(x.id); return `${p.t} (${[x.size, x.color].filter(Boolean).join(' / ')}) × ${x.q} = ${p.p * x.q}`; }).join(' | ');
+    const orderNo = S.slug.toUpperCase().slice(0, 2) + Date.now().toString().slice(-6);
+    const btn = document.getElementById('submitBtn'); btn.disabled = true; btn.textContent = 'جاري تأكيد الطلب…';
+    const payload = { _subject: `أوردر جديد ${orderNo} — ${S.brand}`, order: orderNo, store: S.brand, name, phone, governorate: gov, address: addr, notes, items, subtotal: sub, shipping: ship, total: sub + ship, payment: 'الدفع عند الاستلام' };
+    try {
+      await fetch('https://formsubmit.co/ajax/' + S.email, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(payload) });
+    } catch (e2) { /* keep going: order is still shown and saved locally */ }
+    const orders = JSON.parse(localStorage.getItem('orders_' + S.slug) || '[]');
+    orders.push({ ...payload, at: new Date().toISOString() });
+    localStorage.setItem('orders_' + S.slug, JSON.stringify(orders));
+    setCart([]);
+    document.getElementById('app').innerHTML = `<div class="wrap"><div class="done"><div class="big">✅</div><h2>تم استلام أوردرك</h2>
+      <p style="color:var(--muted)">رقم الأوردر: <b style="color:var(--fg)">${orderNo}</b><br>هنكلمك على ${phone} لتأكيد التوصيل. الدفع عند الاستلام.</p>
+      <a class="btn" href="shop.html">كمّل تسوق</a></div></div>`;
+    window.scrollTo(0, 0);
+  });
+}
+
+function render() {
+  const page = document.body.dataset.page;
+  const app = document.getElementById('app');
+  if (page === 'home') app.innerHTML = homeView();
+  else if (page === 'shop') { app.innerHTML = shopView(); document.getElementById('q').addEventListener('input', shopPaint); document.getElementById('sort').addEventListener('change', shopPaint); shopPaint(); }
+  else if (page === 'product') { const id = new URLSearchParams(location.search).get('p'); app.innerHTML = productView(); productWire(byId(id) || P[0]); }
+  else if (page === 'cart') { app.innerHTML = cartView(); cartWire(); }
+  else if (page === 'checkout') { app.innerHTML = checkoutView(); checkoutWire(); }
+  paintBadge();
+}
+document.addEventListener('DOMContentLoaded', render);
+</script>
+</body>
+</html>
