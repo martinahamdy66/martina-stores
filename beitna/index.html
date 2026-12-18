@@ -1,349 +1,95 @@
-<!doctype html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>بيتنا | أدوات منزلية — الدفع عند الاستلام</title>
-<meta name="description" content="بيتنا — أدوات منزلية. 55 منتج، دفع عند الاستلام وتوصيل لكل محافظات مصر.">
-<meta property="og:title" content="بيتنا | أدوات منزلية — الدفع عند الاستلام">
-<meta property="og:description" content="بيتنا — أدوات منزلية. 55 منتج، دفع عند الاستلام وتوصيل لكل محافظات مصر.">
-<meta property="og:type" content="website">
-<meta name="theme-color" content="#fbf9f4">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
-<style>:root{--bg:#fff;--panel:#fff;--fg:#111;--muted:#777;--accent:#111;--accentfg:#fff;--line:#e5e5e5;--radius:12px}
-*{box-sizing:border-box}
-html,body{margin:0;padding:0}
-body{background:var(--bg);color:var(--fg);font-family:'Cairo',system-ui,-apple-system,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
-header.top{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
-.topbar{display:flex;align-items:center;gap:14px;height:64px}
-.brand{font-weight:800;font-size:20px;letter-spacing:-.3px;display:flex;align-items:center;gap:8px}
-.brand small{font-weight:500;font-size:11px;color:var(--muted);display:block}
-nav.main{display:none;gap:22px;margin-inline-start:26px;font-size:15px;color:var(--muted)}
-nav.main a:hover{color:var(--fg)}
-.top-actions{margin-inline-start:auto;display:flex;align-items:center;gap:14px}
-.cart-link{position:relative;font-weight:700;font-size:15px;padding:8px 12px;border:1px solid var(--line);border-radius:99px}
-.badge{background:var(--accent);color:var(--accentfg);border-radius:99px;font-size:12px;padding:1px 7px;margin-inline-start:6px}
-.hero{position:relative;background:var(--panel);overflow:hidden}
-.hero-in{display:grid;grid-template-columns:1fr;gap:0}
-.hero-copy{padding:44px 16px 34px;max-width:1180px;margin:0 auto}
-.kicker{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);font-weight:700}
-.hero h1{font-size:34px;line-height:1.2;margin:12px 0 12px;letter-spacing:-.5px}
-.hero p{color:var(--muted);font-size:16px;margin:0 0 22px;max-width:46ch}
-.hero-img{width:100%;height:320px;object-fit:cover}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--accent);color:var(--accentfg);border:0;border-radius:var(--radius);padding:14px 22px;font-family:inherit;font-size:16px;font-weight:700;cursor:pointer}
-.btn.wide{width:100%}
-.btn.ghost{background:transparent;color:var(--fg);border:1px solid var(--line)}
-section{padding:34px 0}
-.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:18px}
-.sec-head h2{font-size:22px;margin:0}
-.sec-head a{font-size:14px;color:var(--muted)}
-.cats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.cat{position:relative;border-radius:var(--radius);overflow:hidden;background:var(--panel);border:1px solid var(--line)}
-.cat img{height:150px;width:100%;object-fit:cover}
-.cat b{display:block;padding:12px 14px;font-size:15px}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
-.card .ph{position:relative;aspect-ratio:3/4;background:#f2f2f2;overflow:hidden}
-.card .ph img{width:100%;height:100%;object-fit:cover}
-.tag{position:absolute;inset-inline-start:8px;top:8px;background:var(--accent);color:var(--accentfg);font-size:11px;font-weight:700;padding:3px 8px;border-radius:99px}
-.card .info{padding:10px 12px 14px;display:flex;flex-direction:column;gap:6px}
-.card .nm{font-size:14px;font-weight:600;line-height:1.35;min-height:38px}
-.price{font-weight:800;font-size:16px}
-.price s{color:var(--muted);font-weight:500;font-size:13px;margin-inline-start:8px}
-.sizes{font-size:12px;color:var(--muted)}
-.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}
-.chips::-webkit-scrollbar{display:none}
-.chip{white-space:nowrap;border:1px solid var(--line);background:transparent;color:var(--fg);border-radius:99px;padding:8px 14px;font-family:inherit;font-size:14px;cursor:pointer}
-.chip.on{background:var(--accent);color:var(--accentfg);border-color:var(--accent)}
-.tools{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap}
-.tools input,.tools select{font-family:inherit;font-size:14px;padding:11px 12px;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);color:var(--fg);min-width:0}
-.tools input{flex:1 1 160px}
-.pdp{display:grid;grid-template-columns:1fr;gap:20px;padding-top:18px}
-.pdp .gal img{width:100%;border-radius:var(--radius);object-fit:cover;aspect-ratio:3/4}
-.pdp h1{font-size:24px;margin:0 0 8px;line-height:1.3}
-.pdp .price{font-size:26px}
-.opt{margin:16px 0}
-.opt .lbl{font-size:13px;color:var(--muted);margin-bottom:8px}
-.opts{display:flex;flex-wrap:wrap;gap:8px}
-.opt-btn{border:1px solid var(--line);background:transparent;color:var(--fg);border-radius:8px;padding:9px 14px;font-family:inherit;font-size:14px;cursor:pointer}
-.opt-btn.on{border-color:var(--accent);background:var(--accent);color:var(--accentfg)}
-.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
-.qty button{width:40px;height:44px;border:0;background:transparent;font-size:18px;cursor:pointer;color:var(--fg)}
-.qty span{min-width:40px;text-align:center;font-weight:700}
-.trust{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0}
-.trust div{font-size:13px;color:var(--muted)}
-.trust b{display:block;color:var(--fg);font-size:14px;margin-bottom:2px}
-.rows{display:flex;flex-direction:column;gap:12px}
-.row{display:grid;grid-template-columns:82px 1fr;gap:12px;align-items:center;border:1px solid var(--line);border-radius:var(--radius);padding:10px;background:var(--panel)}
-.row img{width:82px;height:100px;object-fit:cover;border-radius:8px}
-.row .t{font-weight:600;font-size:14px}
-.row .m{font-size:12px;color:var(--muted);margin-top:2px}
-.row .end{margin-inline-start:auto;display:flex;align-items:center;gap:10px}
-.link{background:none;border:0;color:var(--muted);font-family:inherit;font-size:13px;cursor:pointer;text-decoration:underline;padding:0}
-.summary{border:1px solid var(--line);border-radius:var(--radius);padding:16px;background:var(--panel)}
-.summary .l{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin:8px 0}
-.summary .l.total{color:var(--fg);font-weight:800;font-size:18px;border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
-form .f{margin-bottom:14px}
-form label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
-form input,form textarea,form select{width:100%;font-family:inherit;font-size:15px;padding:13px 14px;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);color:var(--fg)}
-.cod{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--accent);border-radius:var(--radius);padding:14px;margin:6px 0 18px;background:color-mix(in srgb,var(--accent) 7%,transparent)}
-.cod b{font-size:14px}
-.cod p{margin:2px 0 0;font-size:12.5px;color:var(--muted)}
-.note{font-size:12px;color:var(--muted);margin-top:10px}
-.done{text-align:center;padding:40px 0}
-.done .big{font-size:44px}
-.done h2{font-size:24px;margin:10px 0}
-footer.site{border-top:1px solid var(--line);margin-top:30px;padding:26px 0;font-size:13px;color:var(--muted)}
-footer.site .fgrid{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between}
-footer.site b{color:var(--fg)}
-@media(min-width:760px){
- nav.main{display:flex}
- .hero-in{grid-template-columns:1.05fr 1fr;align-items:stretch}
- .hero-copy{padding:64px 16px}
- .hero h1{font-size:46px}
- .hero-img{height:100%;min-height:420px}
- .cats{grid-template-columns:repeat(4,1fr)}
- .grid{grid-template-columns:repeat(4,1fr);gap:18px}
- .cat img{height:200px}
- .pdp{grid-template-columns:1fr 1fr;gap:34px}
- .trust{grid-template-columns:repeat(4,1fr)}
- .row{grid-template-columns:100px 1fr auto}
- .row img{width:100px;height:124px}
- .checkout-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:start}
-}
-</style>
-<style>:root{--bg:#fbf9f4;--panel:#ffffff;--fg:#22201a;--muted:#6f6a5f;--accent:#2f6b4f;--accentfg:#ffffff;--line:#e2e0d4;--radius:10px}</style>
-<meta property="og:image" content="https://images.pexels.com/photos/38848780/pexels-photo-38848780.jpeg?auto=compress&cs=tinysrgb&w=1200">
-<meta property="og:site_name" content="بيتنا">
-<meta property="og:locale" content="ar_EG">
-<meta name="twitter:card" content="summary_large_image">
-</head>
-<body data-page="home">
-<header class="top"><div class="wrap topbar">
-  <a class="brand" href="index.html">بيتنا<small>أدوات منزلية</small></a>
-  <nav class="main">
-    <a href="index.html">الرئيسية</a>
-    <a href="shop.html">المتجر</a>
-    <a href="shop.html?cat=kitchen">مطبخ</a><a href="shop.html?cat=organize">تنظيم</a><a href="shop.html?cat=decor">ديكور</a>
-  </nav>
-  <div class="top-actions">
-    <a class="cart-link" href="cart.html">السلة<span class="badge" data-count style="display:none">0</span></a>
-  </div>
-</div></header>
-<main id="app"></main>
-<footer class="site"><div class="wrap">
-  <div class="fgrid">
-    <div><b>بيتنا</b><div>أدوات منزلية — الدفع عند الاستلام وتوصيل لكل محافظات مصر.</div></div>
-    <div><b>الطلب والتوصيل</b><div>التوصيل من ٢ لـ ٤ أيام عمل · شحن ٣٠ ج.م · مجانًا فوق ١٥٠٠ ج.م</div></div>
-    <div><b>الاستبدال</b><div>استبدال أو إرجاع خلال ١٤ يوم من الاستلام لو المنتج بحالته.</div></div>
-  </div>
-  <div style="margin-top:18px;font-size:12px">© 2026 بيتنا — كل الحقوق محفوظة. الأسعار بالجنيه المصري.</div>
-</div></footer>
-<script>window.STORE={"slug": "beitna", "brand": "بيتنا", "tag": "أدوات منزلية", "email": "martinahamdy12@gmail.com", "phone": "201000000003", "theme": {"bg": "#fbf9f4", "panel": "#ffffff", "fg": "#22201a", "muted": "#6f6a5f", "accent": "#2f6b4f", "accentfg": "#ffffff", "line": "#e2e0d4", "radius": "10px"}, "hero": {"img": "kitchen utensils", "kicker": "كل حاجة للبيت", "h1": "بيتك يستاهل تفاصيل أحسن", "p": "أدوات مطبخ عملية، حلول تنظيم ذكية، وديكور بسيط بيغيّر شكل الأوضة — بأسعار في المتناول.", "cta": "اتفرج على المنتجات"}, "heroImg": "38848780", "cats": [{"key": "kitchen", "label": "مطبخ", "img": "7303783"}, {"key": "organize", "label": "تنظيم", "img": "5902896"}, {"key": "decor", "label": "ديكور", "img": "32555688"}, {"key": "bedding", "label": "مفروشات", "img": "6903157"}], "formKey": "c416bbd9b5b75d7f75f653db04f59a3d"};
-window.PRODUCTS=[{"id": "kitchen-01", "t": "طقم ملاعق خشب", "p": 1775, "o": 0, "c": "kitchen", "s": [], "cl": ["خشبي", "أسود", "ستانلس", "أبيض"], "img": "38848780", "d": "خشب طبيعي آمن على الأواني غير اللاصقة، مقاس مريح لليد."}, {"id": "kitchen-02", "t": "مقلاة غير لاصقة", "p": 1775, "o": 0, "c": "kitchen", "s": [], "cl": ["خشبي", "أسود", "ستانلس", "أبيض"], "img": "7303783", "d": "طبقة غير لاصقة قوية، تنفع على كل أنواع البوتاجاز."}, {"id": "kitchen-03", "t": "طقم سكاكين", "p": 2165, "o": 0, "c": "kitchen", "s": [], "cl": ["خشبي", "أسود", "ستانلس", "أبيض"], "img": "9098766", "d": "ستانلس ستيل مقاوم للصدأ وسهل التنظيف."}, {"id": "kitchen-04", "t": "لوح تقطيع خشب", "p": 1895, "o": 2475, "c": "kitchen", "s": [], "cl": ["خشبي", "أسود", "ستانلس", "أبيض"], "img": "31974039", "d": "سيليكون غذائي بيتحمل الحرارة العالية."}, {"id": "kitchen-05", "t": "حلة ستانلس", "p": 775, "o": 1005, "c": "kitchen", "s": [], "cl": ["خشبي", "أسود", "ستانلس", "أبيض"], "img": "7614540", "d": "تصميم عملي بيوفر مساحة في الدولاب."}, {"id": "kitchen-06", "t": "مصفاة سيليكون", "p": 1965, "o": 2455, "c": "kitchen", "s": [], "cl": ["خشبي", "أسود", "ستانلس", "أبيض"], "img": "29713266", "d": "خشب طبيعي آمن على الأواني غير اللاصقة، مقاس مريح لليد."}, {"id": "kitchen-07", "t": "طقم برطمانات توابل", "p": 1145, "o": 0, "c": "kitchen", "s": [], "cl": ["خشبي", "أسود", "ستانلس", "أبيض"], "img": "18071814", "d": "طبقة غير لاصقة قوية، تنفع على كل أنواع البوتاجاز."}, {"id": "kitchen-08", "t": "طقم ملاعق خشب", "p": 1535, "o": 0, "c": "kitchen", "s": [], "cl": ["خشبي", "أسود", "ستانلس", "أبيض"], "img": "30946798", "d": "ستانلس ستيل مقاوم للصدأ وسهل التنظيف."}, {"id": "kitchen-09", "t": "مقلاة غير لاصقة", "p": 2055, "o": 0, "c": "kitchen", "s": [], "cl": ["خشبي", "أسود", "ستانلس", "أبيض"], "img": "6287459", "d": "سيليكون غذائي بيتحمل الحرارة العالية."}, {"id": "kitchen-10", "t": "طقم سكاكين", "p": 2135, "o": 0, "c": "kitchen", "s": [], "cl": ["خشبي", "أسود", "ستانلس", "أبيض"], "img": "18343429", "d": "تصميم عملي بيوفر مساحة في الدولاب."}, {"id": "kitchen-11", "t": "لوح تقطيع خشب", "p": 575, "o": 0, "c": "kitchen", "s": [], "cl": ["خشبي", "أسود", "ستانلس", "أبيض"], "img": "4253133", "d": "خشب طبيعي آمن على الأواني غير اللاصقة، مقاس مريح لليد."}, {"id": "kitchen-12", "t": "حلة ستانلس", "p": 1985, "o": 2585, "c": "kitchen", "s": [], "cl": ["خشبي", "أسود", "ستانلس", "أبيض"], "img": "7166645", "d": "طبقة غير لاصقة قوية، تنفع على كل أنواع البوتاجاز."}, {"id": "kitchen-13", "t": "مصفاة سيليكون", "p": 1765, "o": 0, "c": "kitchen", "s": [], "cl": ["خشبي", "أسود", "ستانلس", "أبيض"], "img": "34993898", "d": "ستانلس ستيل مقاوم للصدأ وسهل التنظيف."}, {"id": "kitchen-14", "t": "طقم برطمانات توابل", "p": 1215, "o": 0, "c": "kitchen", "s": [], "cl": ["خشبي", "أسود", "ستانلس", "أبيض"], "img": "5217889", "d": "سيليكون غذائي بيتحمل الحرارة العالية."}, {"id": "kitchen-15", "t": "طقم ملاعق خشب", "p": 2325, "o": 0, "c": "kitchen", "s": [], "cl": ["خشبي", "أسود", "ستانلس", "أبيض"], "img": "32809021", "d": "تصميم عملي بيوفر مساحة في الدولاب."}, {"id": "kitchen-16", "t": "مقلاة غير لاصقة", "p": 2475, "o": 0, "c": "kitchen", "s": [], "cl": ["خشبي", "أسود", "ستانلس", "أبيض"], "img": "4030055", "d": "خشب طبيعي آمن على الأواني غير اللاصقة، مقاس مريح لليد."}, {"id": "organize-01", "t": "سلة تخزين منسوجة", "p": 1085, "o": 1485, "c": "organize", "s": [], "cl": ["بيج", "أبيض", "خشبي", "رمادي"], "img": "21550127", "d": "منسوجة يدويًا، تنفع لغرفة النوم أو الحمام."}, {"id": "organize-02", "t": "صندوق تنظيم بغطاء", "p": 1285, "o": 0, "c": "organize", "s": [], "cl": ["بيج", "أبيض", "خشبي", "رمادي"], "img": "5902896", "d": "غطاء محكم بيحفظ الحاجة من التراب."}, {"id": "organize-03", "t": "طقم علب تنظيم", "p": 1165, "o": 1655, "c": "organize", "s": [], "cl": ["بيج", "أبيض", "خشبي", "رمادي"], "img": "10080934", "d": "طقم بثلاث مقاسات لتنظيم أي ركن في البيت."}, {"id": "organize-04", "t": "رف تنظيم متعدد الطوابق", "p": 1475, "o": 0, "c": "organize", "s": [], "cl": ["بيج", "أبيض", "خشبي", "رمادي"], "img": "20114509", "d": "خفيف وسهل التركيب من غير مسامير."}, {"id": "organize-05", "t": "منظم أدراج", "p": 945, "o": 0, "c": "organize", "s": [], "cl": ["بيج", "أبيض", "خشبي", "رمادي"], "img": "36621206", "d": "منسوجة يدويًا، تنفع لغرفة النوم أو الحمام."}, {"id": "organize-06", "t": "سلة تخزين منسوجة", "p": 695, "o": 0, "c": "organize", "s": [], "cl": ["بيج", "أبيض", "خشبي", "رمادي"], "img": "8544015", "d": "غطاء محكم بيحفظ الحاجة من التراب."}, {"id": "organize-07", "t": "صندوق تنظيم بغطاء", "p": 1325, "o": 0, "c": "organize", "s": [], "cl": ["بيج", "أبيض", "خشبي", "رمادي"], "img": "6913203", "d": "طقم بثلاث مقاسات لتنظيم أي ركن في البيت."}, {"id": "organize-08", "t": "طقم علب تنظيم", "p": 415, "o": 0, "c": "organize", "s": [], "cl": ["بيج", "أبيض", "خشبي", "رمادي"], "img": "38573375", "d": "خفيف وسهل التركيب من غير مسامير."}, {"id": "organize-09", "t": "رف تنظيم متعدد الطوابق", "p": 965, "o": 0, "c": "organize", "s": [], "cl": ["بيج", "أبيض", "خشبي", "رمادي"], "img": "14252157", "d": "منسوجة يدويًا، تنفع لغرفة النوم أو الحمام."}, {"id": "organize-10", "t": "منظم أدراج", "p": 895, "o": 1245, "c": "organize", "s": [], "cl": ["بيج", "أبيض", "خشبي", "رمادي"], "img": "6395842", "d": "غطاء محكم بيحفظ الحاجة من التراب."}, {"id": "organize-11", "t": "سلة تخزين منسوجة", "p": 395, "o": 0, "c": "organize", "s": [], "cl": ["بيج", "أبيض", "خشبي", "رمادي"], "img": "5926443", "d": "طقم بثلاث مقاسات لتنظيم أي ركن في البيت."}, {"id": "organize-12", "t": "صندوق تنظيم بغطاء", "p": 515, "o": 715, "c": "organize", "s": [], "cl": ["بيج", "أبيض", "خشبي", "رمادي"], "img": "8580745", "d": "خفيف وسهل التركيب من غير مسامير."}, {"id": "organize-13", "t": "طقم علب تنظيم", "p": 485, "o": 635, "c": "organize", "s": [], "cl": ["بيج", "أبيض", "خشبي", "رمادي"], "img": "6851831", "d": "منسوجة يدويًا، تنفع لغرفة النوم أو الحمام."}, {"id": "organize-14", "t": "رف تنظيم متعدد الطوابق", "p": 1165, "o": 0, "c": "organize", "s": [], "cl": ["بيج", "أبيض", "خشبي", "رمادي"], "img": "31266794", "d": "غطاء محكم بيحفظ الحاجة من التراب."}, {"id": "decor-01", "t": "سجادة صغيرة منسوجة", "p": 2545, "o": 0, "c": "decor", "s": [], "cl": ["بيج", "أوف وايت", "رمادي", "زيتي"], "img": "32002937", "d": "منسوجة بحرفية، بتضيف دفء للصالون."}, {"id": "decor-02", "t": "مفرش كتان", "p": 1945, "o": 0, "c": "decor", "s": [], "cl": ["بيج", "أوف وايت", "رمادي", "زيتي"], "img": "32555688", "d": "كتان طبيعي بيتنفس وبيتدلق بشكل جميل."}, {"id": "decor-03", "t": "وسادة ديكور", "p": 705, "o": 925, "c": "decor", "s": [], "cl": ["بيج", "أوف وايت", "رمادي", "زيتي"], "img": "40167789", "d": "سيراميك مصنوع يدوي، كل قطعة ليها طابعها."}, {"id": "decor-04", "t": "مزهرية سيراميك", "p": 1335, "o": 0, "c": "decor", "s": [], "cl": ["بيج", "أوف وايت", "رمادي", "زيتي"], "img": "30427077", "d": "تفاصيل بسيطة بتغيّر شكل الأوضة."}, {"id": "decor-05", "t": "شمعة معطرة", "p": 2395, "o": 0, "c": "decor", "s": [], "cl": ["بيج", "أوف وايت", "رمادي", "زيتي"], "img": "7119222", "d": "منسوجة بحرفية، بتضيف دفء للصالون."}, {"id": "decor-06", "t": "مرآة حائط", "p": 3015, "o": 0, "c": "decor", "s": [], "cl": ["بيج", "أوف وايت", "رمادي", "زيتي"], "img": "28539322", "d": "كتان طبيعي بيتنفس وبيتدلق بشكل جميل."}, {"id": "decor-07", "t": "سجادة صغيرة منسوجة", "p": 1395, "o": 0, "c": "decor", "s": [], "cl": ["بيج", "أوف وايت", "رمادي", "زيتي"], "img": "31925625", "d": "سيراميك مصنوع يدوي، كل قطعة ليها طابعها."}, {"id": "decor-08", "t": "مفرش كتان", "p": 3025, "o": 0, "c": "decor", "s": [], "cl": ["بيج", "أوف وايت", "رمادي", "زيتي"], "img": "28055261", "d": "تفاصيل بسيطة بتغيّر شكل الأوضة."}, {"id": "decor-09", "t": "وسادة ديكور", "p": 1085, "o": 0, "c": "decor", "s": [], "cl": ["بيج", "أوف وايت", "رمادي", "زيتي"], "img": "5793645", "d": "منسوجة بحرفية، بتضيف دفء للصالون."}, {"id": "decor-10", "t": "مزهرية سيراميك", "p": 3395, "o": 0, "c": "decor", "s": [], "cl": ["بيج", "أوف وايت", "رمادي", "زيتي"], "img": "6782438", "d": "كتان طبيعي بيتنفس وبيتدلق بشكل جميل."}, {"id": "decor-11", "t": "شمعة معطرة", "p": 2195, "o": 2905, "c": "decor", "s": [], "cl": ["بيج", "أوف وايت", "رمادي", "زيتي"], "img": "17301476", "d": "سيراميك مصنوع يدوي، كل قطعة ليها طابعها."}, {"id": "decor-12", "t": "مرآة حائط", "p": 1975, "o": 0, "c": "decor", "s": [], "cl": ["بيج", "أوف وايت", "رمادي", "زيتي"], "img": "6903157", "d": "تفاصيل بسيطة بتغيّر شكل الأوضة."}, {"id": "decor-13", "t": "سجادة صغيرة منسوجة", "p": 525, "o": 0, "c": "decor", "s": [], "cl": ["بيج", "أوف وايت", "رمادي", "زيتي"], "img": "7858828", "d": "منسوجة بحرفية، بتضيف دفء للصالون."}, {"id": "decor-14", "t": "مفرش كتان", "p": 2015, "o": 0, "c": "decor", "s": [], "cl": ["بيج", "أوف وايت", "رمادي", "زيتي"], "img": "15291907", "d": "كتان طبيعي بيتنفس وبيتدلق بشكل جميل."}, {"id": "bedding-01", "t": "طقم ملايات قطن", "p": 2545, "o": 0, "c": "bedding", "s": ["مفرد", "دوبل", "كينج"], "cl": ["أبيض", "بيج", "رمادي", "أزرق فاتح"], "img": "10061393", "d": "قطن ١٠٠٪ بيتنفس، ناعم على الجلد."}, {"id": "bedding-02", "t": "لحاف خفيف", "p": 1845, "o": 0, "c": "bedding", "s": ["مفرد", "دوبل", "كينج"], "cl": ["أبيض", "بيج", "رمادي", "أزرق فاتح"], "img": "28513849", "d": "خامة خفيفة مناسبة للصيف المصري."}, {"id": "bedding-03", "t": "طقم غطاء وسائد", "p": 895, "o": 0, "c": "bedding", "s": ["مفرد", "دوبل", "كينج"], "cl": ["أبيض", "بيج", "رمادي", "أزرق فاتح"], "img": "9616714", "d": "لون ثابت بعد الغسيل المتكرر."}, {"id": "bedding-04", "t": "ملاية قطن ساتان", "p": 1675, "o": 0, "c": "bedding", "s": ["مفرد", "دوبل", "كينج"], "cl": ["أبيض", "بيج", "رمادي", "أزرق فاتح"], "img": "7598137", "d": "مقاسات تناسب السراير المفردة والدوبل."}, {"id": "bedding-05", "t": "بطانية صوف", "p": 2825, "o": 3685, "c": "bedding", "s": ["مفرد", "دوبل", "كينج"], "cl": ["أبيض", "بيج", "رمادي", "أزرق فاتح"], "img": "6634449", "d": "قطن ١٠٠٪ بيتنفس، ناعم على الجلد."}, {"id": "bedding-06", "t": "طقم ملايات قطن", "p": 1035, "o": 0, "c": "bedding", "s": ["مفرد", "دوبل", "كينج"], "cl": ["أبيض", "بيج", "رمادي", "أزرق فاتح"], "img": "5644712", "d": "خامة خفيفة مناسبة للصيف المصري."}, {"id": "bedding-07", "t": "لحاف خفيف", "p": 2585, "o": 0, "c": "bedding", "s": ["مفرد", "دوبل", "كينج"], "cl": ["أبيض", "بيج", "رمادي", "أزرق فاتح"], "img": "20523089", "d": "لون ثابت بعد الغسيل المتكرر."}, {"id": "bedding-08", "t": "طقم غطاء وسائد", "p": 1815, "o": 2235, "c": "bedding", "s": ["مفرد", "دوبل", "كينج"], "cl": ["أبيض", "بيج", "رمادي", "أزرق فاتح"], "img": "6633533", "d": "مقاسات تناسب السراير المفردة والدوبل."}, {"id": "bedding-09", "t": "ملاية قطن ساتان", "p": 2135, "o": 0, "c": "bedding", "s": ["مفرد", "دوبل", "كينج"], "cl": ["أبيض", "بيج", "رمادي", "أزرق فاتح"], "img": "18517124", "d": "قطن ١٠٠٪ بيتنفس، ناعم على الجلد."}, {"id": "bedding-10", "t": "بطانية صوف", "p": 1035, "o": 0, "c": "bedding", "s": ["مفرد", "دوبل", "كينج"], "cl": ["أبيض", "بيج", "رمادي", "أزرق فاتح"], "img": "5835536", "d": "خامة خفيفة مناسبة للصيف المصري."}, {"id": "bedding-11", "t": "طقم ملايات قطن", "p": 795, "o": 985, "c": "bedding", "s": ["مفرد", "دوبل", "كينج"], "cl": ["أبيض", "بيج", "رمادي", "أزرق فاتح"], "img": "6010874", "d": "لون ثابت بعد الغسيل المتكرر."}];
-</script>
-<script>/* storefront app */
-const S = window.STORE, P = window.PRODUCTS;
-const CUR = 'ج.م';
-const money = n => n.toLocaleString('en-US') + ' ' + CUR;
-const byId = id => P.find(p => p.id === id);
-const CART_KEY = 'cart_' + S.slug;
-const catLabel = k => (S.cats.find(c => c.key === k) || {}).label || '';
-const IMG = (id, w) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=${w || 900}`;
-
-function getCart() { try { return JSON.parse(localStorage.getItem(CART_KEY)) || []; } catch (e) { return []; } }
-function setCart(c) { localStorage.setItem(CART_KEY, JSON.stringify(c)); paintBadge(); }
-function addToCart(id, size, color, qty) {
-  const c = getCart();
-  const key = id + '|' + (size || '') + '|' + (color || '');
-  const f = c.find(x => x.k === key);
-  if (f) f.q += qty || 1; else c.push({ k: key, id, size, color, q: qty || 1 });
-  setCart(c);
-}
-function cartCount() { return getCart().reduce((a, x) => a + x.q, 0); }
-function cartTotal() { return getCart().reduce((a, x) => a + (byId(x.id) ? byId(x.id).p : 0) * x.q, 0); }
-function paintBadge() {
-  document.querySelectorAll('[data-count]').forEach(el => { const n = cartCount(); el.textContent = n; el.style.display = n ? 'inline-block' : 'none'; });
-}
-function el(html) { const d = document.createElement('div'); d.innerHTML = html.trim(); return d.firstElementChild; }
-
-function card(p) {
-  const off = p.o ? Math.round((1 - p.p / p.o) * 100) : 0;
-  return `<a class="card" href="product.html?p=${p.id}">
-    <div class="ph">${p.img ? `<img loading="lazy" src="${IMG(p.img, 600)}" alt="${p.t}">` : ''}${off ? `<span class="tag">-${off}%</span>` : ''}</div>
-    <div class="info"><div class="nm">${p.t}</div>
-    <div class="price">${money(p.p)}${p.o ? `<s>${money(p.o)}</s>` : ''}</div>
-    <div class="sizes">${catLabel(p.c)}${p.s.length ? ' · ' + p.s.slice(0, 4).join(' / ') : ''}</div></div></a>`;
-}
-function grid(list) { return `<div class="grid">${list.map(card).join('')}</div>`; }
-
-function homeView() {
-  const feat = P.filter(p => p.o).slice(0, 8);
-  const best = (feat.length >= 4 ? feat : P.slice(0, 8));
-  return `
-  <section class="hero" style="padding:0"><div class="hero-in">
-    <div class="hero-copy"><div class="kicker">${S.tag}</div><h1>${S.hero.h1}</h1><p>${S.hero.p}</p>
-    <a class="btn" href="shop.html">${S.hero.cta}</a></div>
-    <img class="hero-img" src="${IMG(S.heroImg, 1100)}" alt="${S.brand}">
-  </div></section>
-  <div class="wrap"><section><div class="sec-head"><h2>تسوّق حسب القسم</h2><a href="shop.html">كل المنتجات</a></div>
-    <div class="cats">${S.cats.map(c => `<a class="cat" href="shop.html?cat=${c.key}">${c.img ? `<img loading="lazy" src="${IMG(c.img, 500)}" alt="${c.label}">` : ''}<b>${c.label}</b></a>`).join('')}</div></section>
-  <section><div class="sec-head"><h2>الأكثر مبيعاً</h2><a href="shop.html">اتفرج على الكل</a></div>${grid(best)}</section>
-  <section><div class="trust">
-    <div><b>دفع عند الاستلام</b>تدفع لما الأوردر يوصلك</div>
-    <div><b>توصيل لكل المحافظات</b>من ٢ لـ ٤ أيام عمل</div>
-    <div><b>استبدال خلال ١٤ يوم</b>لو المقاس مش مناسب</div>
-    <div><b>دعم على واتساب</b>بنرد على استفساراتك بسرعة</div>
-  </div></section>
-  <section><div class="sec-head"><h2>${P.length} منتج في المتجر</h2><a href="shop.html">شوف التشكيلة</a></div>${grid(P.slice(8, 16))}</section></div>`;
-}
-
-function shopView() {
-  const q = new URLSearchParams(location.search);
-  const active = q.get('cat') || 'all';
-  return `<div class="wrap"><section>
-    <div class="sec-head"><h2>${active === 'all' ? 'كل المنتجات' : catLabel(active)}</h2><span style="font-size:13px;color:var(--muted)">${P.length} منتج</span></div>
-    <div class="chips">${['all'].concat(S.cats.map(c => c.key)).map(k => `<a class="chip ${k === active ? 'on' : ''}" href="shop.html${k === 'all' ? '' : '?cat=' + k}">${k === 'all' ? 'الكل' : catLabel(k)}</a>`).join('')}</div>
-    <div class="tools"><input id="q" placeholder="دوّر على منتج…" aria-label="بحث"><select id="sort" aria-label="ترتيب"><option value="n">الأحدث</option><option value="pl">السعر: من الأقل</option><option value="ph">السعر: من الأعلى</option></select></div>
-    <div id="list"></div></section></div>`;
-}
-function shopPaint() {
-  const q = new URLSearchParams(location.search);
-  const cat = q.get('cat') || 'all';
-  const term = (document.getElementById('q').value || '').trim();
-  const sort = document.getElementById('sort').value;
-  let list = P.filter(p => (cat === 'all' || p.c === cat) && (!term || p.t.includes(term) || catLabel(p.c).includes(term)));
-  if (sort === 'pl') list = list.slice().sort((a, b) => a.p - b.p);
-  if (sort === 'ph') list = list.slice().sort((a, b) => b.p - a.p);
-  document.getElementById('list').innerHTML = list.length ? grid(list) : '<p style="color:var(--muted)">مفيش نتايج مطابقة. جرّب كلمة تانية.</p>';
-}
-
-function productView() {
-  const id = new URLSearchParams(location.search).get('p');
-  const p = byId(id) || P[0];
-  const off = p.o ? Math.round((1 - p.p / p.o) * 100) : 0;
-  const related = P.filter(x => x.c === p.c && x.id !== p.id).slice(0, 4);
-  return `<div class="wrap"><div class="pdp">
-    <div class="gal">${p.img ? `<img src="${IMG(p.img, 1000)}" alt="${p.t}">` : ''}</div>
-    <div>
-      <div class="kicker">${catLabel(p.c)}</div>
-      <h1>${p.t}</h1>
-      <div class="price">${money(p.p)}${p.o ? `<s>${money(p.o)}</s>` : ''}${off ? ` <span style="color:var(--accent);font-size:14px">وفّر ${off}%</span>` : ''}</div>
-      <p style="color:var(--muted);margin:14px 0 0">${p.d}</p>
-      ${p.s.length ? `<div class="opt"><div class="lbl">المقاس</div><div class="opts" id="sizes">${p.s.map((s, i) => `<button class="opt-btn ${i === 0 ? 'on' : ''}" data-v="${s}">${s}</button>`).join('')}</div></div>` : ''}
-      ${p.cl.length ? `<div class="opt"><div class="lbl">اللون</div><div class="opts" id="colors">${p.cl.map((c, i) => `<button class="opt-btn ${i === 0 ? 'on' : ''}" data-v="${c}">${c}</button>`).join('')}</div></div>` : ''}
-      <div class="opt"><div class="lbl">الكمية</div><div class="qty"><button id="minus">−</button><span id="qty">1</span><button id="plus">+</button></div></div>
-      <button class="btn wide" id="buy">اشتري الآن · دفع عند الاستلام</button>
-      <button class="btn ghost wide" id="add" style="margin-top:10px">أضف للسلة</button>
-      <div class="note">الشحن ٣٠ ج.م — مجانًا للأوردرات فوق ١٥٠٠ ج.م. الاستبدال متاح خلال ١٤ يوم.</div>
-    </div></div>
-    <section><div class="sec-head"><h2>ممكن يعجبك كمان</h2><a href="shop.html?cat=${p.c}">كل ${catLabel(p.c)}</a></div>${grid(related)}</section></div>`;
-}
-function productWire(p) {
-  let size = p.s[0] || '', color = p.cl[0] || '', qty = 1;
-  const pick = (boxId, set) => { const box = document.getElementById(boxId); if (!box) return; box.addEventListener('click', e => { const b = e.target.closest('.opt-btn'); if (!b) return; [...box.children].forEach(x => x.classList.remove('on')); b.classList.add('on'); set(b.dataset.v); }); };
-  pick('sizes', v => size = v); pick('colors', v => color = v);
-  document.getElementById('plus').onclick = () => { qty = Math.min(9, qty + 1); document.getElementById('qty').textContent = qty; };
-  document.getElementById('minus').onclick = () => { qty = Math.max(1, qty - 1); document.getElementById('qty').textContent = qty; };
-  document.getElementById('add').onclick = () => { addToCart(p.id, size, color, qty); location.href = 'cart.html'; };
-  document.getElementById('buy').onclick = () => { addToCart(p.id, size, color, qty); location.href = 'checkout.html'; };
-}
-
-function cartView() {
-  const c = getCart();
-  if (!c.length) return `<div class="wrap"><div class="done"><div class="big">🛒</div><h2>السلة فاضية</h2><p style="color:var(--muted)">اختار اللي يعجبك من التشكيلة وابدأ التسوق.</p><a class="btn" href="shop.html">اتفرج على المنتجات</a></div></div>`;
-  const sub = cartTotal(), ship = sub >= 1500 ? 0 : 30;
-  return `<div class="wrap"><section><div class="sec-head"><h2>سلة المشتريات</h2><span style="font-size:13px;color:var(--muted)">${cartCount()} قطعة</span></div>
-  <div class="checkout-grid"><div class="rows">${c.map(x => { const p = byId(x.id); if (!p) return ''; return `<div class="row"><img src="${IMG(p.img, 300)}" alt="${p.t}"><div><div class="t">${p.t}</div><div class="m">${[x.size, x.color].filter(Boolean).join(' · ')}</div><div class="m">${money(p.p)} × ${x.q}</div></div>
-  <div class="end"><div class="qty"><button data-dec="${x.k}">−</button><span>${x.q}</span><button data-inc="${x.k}">+</button></div><button class="link" data-del="${x.k}">حذف</button></div></div>`; }).join('')}</div>
-  <div class="summary"><div class="l"><span>الإجمالي الفرعي</span><span>${money(sub)}</span></div><div class="l"><span>الشحن</span><span>${ship ? money(ship) : 'مجاني'}</span></div><div class="l total"><span>الإجمالي</span><span>${money(sub + ship)}</span></div>
-  <a class="btn wide" href="checkout.html" style="margin-top:14px">إتمام الطلب</a><div class="note">الدفع عند الاستلام — مفيش دفع أونلاين.</div></div></div></section></div>`;
-}
-function cartWire() {
-  document.addEventListener('click', e => {
-    const inc = e.target.closest('[data-inc]'), dec = e.target.closest('[data-dec]'), del = e.target.closest('[data-del]');
-    if (!inc && !dec && !del) return;
-    const c = getCart();
-    const key = (inc || dec || del).dataset.inc || (inc || dec || del).dataset.dec || (inc || dec || del).dataset.del;
-    const it = c.find(x => x.k === key); if (!it) return;
-    if (inc) it.q = Math.min(9, it.q + 1);
-    if (dec) it.q -= 1;
-    if (del) it.q = 0;
-    setCart(c.filter(x => x.q > 0));
-    render();
-  });
-}
-
-function checkoutView() {
-  const c = getCart();
-  if (!c.length) return `<div class="wrap"><div class="done"><h2>مفيش حاجة في السلة</h2><a class="btn" href="shop.html">اتفرج على المنتجات</a></div></div>`;
-  const sub = cartTotal(), ship = sub >= 1500 ? 0 : 30;
-  return `<div class="wrap"><section><div class="sec-head"><h2>إتمام الطلب</h2></div><div class="checkout-grid">
-  <form id="order">
-    <div class="f"><label for="name">الاسم بالكامل</label><input id="name" required placeholder="مثال: مروان أحمد"></div>
-    <div class="f"><label for="phone">رقم الموبايل</label><input id="phone" required inputmode="tel" placeholder="01xxxxxxxxx"></div>
-    <div class="f"><label for="gov">المحافظة</label><input id="gov" required placeholder="مثال: القاهرة"></div>
-    <div class="f"><label for="addr">العنوان بالتفصيل</label><textarea id="addr" rows="3" required placeholder="الشارع، رقم العمارة، الدور، علامة مميزة"></textarea></div>
-    <div class="f"><label for="notes">ملاحظات (اختياري)</label><input id="notes" placeholder="وقت مناسب للتوصيل أو أي تفاصيل"></div>
-    <div class="cod"><span>💵</span><div><b>الدفع عند الاستلام</b><p>هتدفع كاش للمندوب لما الأوردر يوصلك. مفيش دفع أونلاين ولا بيانات كارت.</p></div></div>
-    <button class="btn wide" type="submit" id="submitBtn">تأكيد الطلب</button>
-    <div class="note" id="err" style="color:#c0392b"></div>
-  </form>
-  <div class="summary"><b style="font-size:15px">ملخص الأوردر</b>
-    ${c.map(x => { const p = byId(x.id); return `<div class="l"><span>${p.t} × ${x.q}</span><span>${money(p.p * x.q)}</span></div>`; }).join('')}
-    <div class="l"><span>الشحن</span><span>${ship ? money(ship) : 'مجاني'}</span></div>
-    <div class="l total"><span>الإجمالي</span><span>${money(sub + ship)}</span></div></div>
-  </div></section></div>`;
-}
-function checkoutWire() {
-  const form = document.getElementById('order'); if (!form) return;
-  form.addEventListener('submit', async e => {
-    e.preventDefault();
-    const name = document.getElementById('name').value.trim();
-    const phone = document.getElementById('phone').value.trim();
-    const gov = document.getElementById('gov').value.trim();
-    const addr = document.getElementById('addr').value.trim();
-    const notes = document.getElementById('notes').value.trim();
-    const err = document.getElementById('err');
-    if (!/^01[0125]\d{8}$/.test(phone.replace(/\s/g, ''))) { err.textContent = 'رقم الموبايل مش صح — اكتبه بالشكل 01xxxxxxxxx'; return; }
-    if (name.length < 3 || addr.length < 8) { err.textContent = 'راجع الاسم والعنوان'; return; }
-    const c = getCart(), sub = cartTotal(), ship = sub >= 1500 ? 0 : 30;
-    const items = c.map(x => { const p = byId(x.id); return `${p.t} (${[x.size, x.color].filter(Boolean).join(' / ')}) × ${x.q} = ${p.p * x.q}`; }).join(' | ');
-    const orderNo = S.slug.toUpperCase().slice(0, 2) + Date.now().toString().slice(-6);
-    const btn = document.getElementById('submitBtn'); btn.disabled = true; btn.textContent = 'جاري تأكيد الطلب…';
-    const payload = { _subject: `أوردر جديد ${orderNo} — ${S.brand}`, order: orderNo, store: S.brand, name, phone, governorate: gov, address: addr, notes, items, subtotal: sub, shipping: ship, total: sub + ship, payment: 'الدفع عند الاستلام' };
-    const post = fetch('https://formsubmit.co/ajax/' + S.formKey, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(payload) });
-    try { await Promise.race([post, new Promise(r => setTimeout(r, 6000))]); } catch (e2) { /* order still shown and saved locally */ }
-    const orders = JSON.parse(localStorage.getItem('orders_' + S.slug) || '[]');
-    orders.push({ ...payload, at: new Date().toISOString() });
-    localStorage.setItem('orders_' + S.slug, JSON.stringify(orders));
-    setCart([]);
-    const wa = 'https://wa.me/' + S.phone + '?text=' + encodeURIComponent('أوردر رقم ' + orderNo + ' — ' + name + ' — ' + phone + ' — ' + addr);
-    const doneHtml = '<div class="wrap"><div class="done"><div class="big">✅</div><h2>تم استلام أوردرك</h2>'
-      + '<p style="color:var(--muted)">رقم الأوردر: <b style="color:var(--fg)">' + orderNo + '</b><br>هنكلمك على ' + phone + ' لتأكيد التوصيل. الدفع عند الاستلام.</p>'
-      + '<a class="btn" href="' + wa + '" target="_blank" rel="noopener" style="margin-inline-end:8px">أرسل التفاصيل على واتساب</a>'
-      + '<a class="btn ghost" href="shop.html">كمّل تسوق</a></div></div>';
-    document.getElementById('app').innerHTML = doneHtml;
-    window.scrollTo(0, 0);
-  });
-}
-
-function render() {
-  const page = document.body.dataset.page;
-  const app = document.getElementById('app');
-  if (page === 'home') app.innerHTML = homeView();
-  else if (page === 'shop') { app.innerHTML = shopView(); document.getElementById('q').addEventListener('input', shopPaint); document.getElementById('sort').addEventListener('change', shopPaint); shopPaint(); }
-  else if (page === 'product') { const id = new URLSearchParams(location.search).get('p'); app.innerHTML = productView(); productWire(byId(id) || P[0]); }
-  else if (page === 'cart') { app.innerHTML = cartView(); cartWire(); }
-  else if (page === 'checkout') { app.innerHTML = checkoutView(); checkoutWire(); }
-  paintBadge();
-}
-document.addEventListener('DOMContentLoaded', render);
-</script>
-</body>
-</html>
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بيتنا | أدوات منزلية — الدفع عند الاستلام</title><meta name="description" content="بيتنا — أدوات مطبخ وتنظيم وديكور مختارة بعناية: خشب، سيراميك، وقماش طبيعي.">
+<meta property="og:title" content="بيتنا | أدوات منزلية — الدفع عند الاستلام"><meta property="og:description" content="بيتنا — أدوات مطبخ وتنظيم وديكور مختارة بعناية: خشب، سيراميك، وقماش طبيعي.">
+<meta property="og:type" content="website"><meta property="og:image" content="img/hero.webp">
+<meta name="theme-color" content="#F7F2E9">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El Messiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body data-page="home"><div class="bar"><div class="in"><span>توصيل لكل محافظات مصر</span> <span>الدفع عند الاستلام</span> <span>استبدال خلال ١٤ يوم</span> <span>شحن مجاني فوق 1,200 ج.م</span> <span>توصيل لكل محافظات مصر</span> <span>الدفع عند الاستلام</span> <span>استبدال خلال ١٤ يوم</span> <span>شحن مجاني فوق 1,200 ج.م</span> <span>توصيل لكل محافظات مصر</span> <span>الدفع عند الاستلام</span> <span>استبدال خلال ١٤ يوم</span> <span>شحن مجاني فوق 1,200 ج.م</span><span>توصيل لكل محافظات مصر</span> <span>الدفع عند الاستلام</span> <span>استبدال خلال ١٤ يوم</span> <span>شحن مجاني فوق 1,200 ج.م</span> <span>توصيل لكل محافظات مصر</span> <span>الدفع عند الاستلام</span> <span>استبدال خلال ١٤ يوم</span> <span>شحن مجاني فوق 1,200 ج.م</span> <span>توصيل لكل محافظات مصر</span> <span>الدفع عند الاستلام</span> <span>استبدال خلال ١٤ يوم</span> <span>شحن مجاني فوق 1,200 ج.م</span></div></div><header class="hdr"><div class="wrap row">
+<a class="logo" href="index.html"><span class="ar">بيتنا</span><span class="en">BEITNA</span></a>
+<nav><a href="shop.html">المتجر</a><a href="index.html#cats">الأقسام</a><a href="index.html#story">عن بيتنا</a></nav>
+<div class="tools">
+<a class="cartbtn" href="cart.html">السلة <b data-count style="display:none">0</b></a>
+</div></div></header><main>
+<section style="padding:0" class="hero split"><img src="img/hero.webp" alt="حاجات صغيرة بتغيّر البيت" width="2000" height="1125"><div class="ov"></div>
+<div class="copy"><span class="lat">BEITNA — أدوات منزلية</span>
+<h1>حاجات صغيرة بتغيّر البيت</h1><p>أدوات مطبخ وتنظيم وديكور مختارة بعناية: خشب، سيراميك، وقماش طبيعي.</p><a class="btn" href="shop.html">اتفرج على الأدوات</a></div></section>
+<section id="cats"><div class="wrap"><div class="sechead"><div><span class="lat">مواد طبيعية</span><h2>تسوّق حسب القسم</h2></div><a href="shop.html">كل المنتجات (62)</a></div>
+<div class="cats"><a class="cat rv" href="shop.html?cat=kitchen"><img loading="lazy" src="img/be06.webp" alt="مطبخ"><span class="lb"><b>مطبخ</b><i>42 قطعة</i></span></a><a class="cat rv" href="shop.html?cat=organize"><img loading="lazy" src="img/be05.webp" alt="تنظيم"><span class="lb"><b>تنظيم</b><i>9 قطعة</i></span></a><a class="cat rv" href="shop.html?cat=decor"><img loading="lazy" src="img/be01.webp" alt="ديكور"><span class="lb"><b>ديكور</b><i>10 قطعة</i></span></a><a class="cat rv" href="shop.html?cat=bedding"><img loading="lazy" src="img/be51.webp" alt="مفروشات"><span class="lb"><b>مفروشات</b><i>1 قطعة</i></span></a></div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="sechead"><div><span class="lat">NEW IN</span><h2>وصل حديثًا</h2></div><a href="shop.html">شوف الكل</a></div>
+<div class="grid"><article class="card rv" data-cat="decor" data-p="1600" data-n="0">
+<a href="product-be01.html"><div class="ph"><img loading="lazy" src="img/be01.webp" alt="صينية تقديم مذهبة" width="1000" height="1333"><span class="tag">جديد</span></div></a>
+<a href="product-be01.html"><h3 class="nm">صينية تقديم مذهبة</h3></a>
+<div class="pr">1,600 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="be01">أضف للسلة</button></article><article class="card rv" data-cat="decor" data-p="420" data-n="1">
+<a href="product-be02.html"><div class="ph"><img loading="lazy" src="img/be02.webp" alt="صينية خشب بيضاوي" width="1000" height="1333"><span class="tag">جديد</span></div></a>
+<a href="product-be02.html"><h3 class="nm">صينية خشب بيضاوي</h3></a>
+<div class="pr">420 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="be02">أضف للسلة</button></article><article class="card rv" data-cat="decor" data-p="540" data-n="2">
+<a href="product-be03.html"><div class="ph"><img loading="lazy" src="img/be03.webp" alt="صينية خشب بحواف عالية" width="1000" height="1333"><span class="tag">جديد</span></div></a>
+<a href="product-be03.html"><h3 class="nm">صينية خشب بحواف عالية</h3></a>
+<div class="pr">540 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="be03">أضف للسلة</button></article><article class="card rv" data-cat="decor" data-p="450" data-n="3">
+<a href="product-be04.html"><div class="ph"><img loading="lazy" src="img/be04.webp" alt="فازة سيراميك صغيرة" width="1000" height="1333"></div></a>
+<a href="product-be04.html"><h3 class="nm">فازة سيراميك صغيرة</h3></a>
+<div class="pr">450 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="be04">أضف للسلة</button></article><article class="card rv" data-cat="organize" data-p="539" data-n="4">
+<a href="product-be05.html"><div class="ph"><img loading="lazy" src="img/be05.webp" alt="ممسحة أرضية مايكروفايبر" width="1000" height="1333"></div></a>
+<a href="product-be05.html"><h3 class="nm">ممسحة أرضية مايكروفايبر</h3></a>
+<div class="pr">539 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="be05">أضف للسلة</button></article><article class="card rv" data-cat="kitchen" data-p="363" data-n="5">
+<a href="product-be06.html"><div class="ph"><img loading="lazy" src="img/be06.webp" alt="بولة سلطة بورسلان أزرق" width="1000" height="1333"></div></a>
+<a href="product-be06.html"><h3 class="nm">بولة سلطة بورسلان أزرق</h3></a>
+<div class="pr">363 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="be06">أضف للسلة</button></article><article class="card rv" data-cat="kitchen" data-p="968" data-n="6">
+<a href="product-be07.html"><div class="ph"><img loading="lazy" src="img/be07.webp" alt="ديسبنسر مشروبات زجاج ٢×٢.٣ لتر" width="1000" height="1333"></div></a>
+<a href="product-be07.html"><h3 class="nm">ديسبنسر مشروبات زجاج ٢×٢.٣ لتر</h3></a>
+<div class="pr">968 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="be07">أضف للسلة</button></article><article class="card rv" data-cat="kitchen" data-p="627" data-n="7">
+<a href="product-be08.html"><div class="ph"><img loading="lazy" src="img/be08.webp" alt="بولة سلطة بورسلان كبيرة" width="1000" height="1333"></div></a>
+<a href="product-be08.html"><h3 class="nm">بولة سلطة بورسلان كبيرة</h3></a>
+<div class="pr">627 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="be08">أضف للسلة</button></article></div></div></section>
+<section id="story" style="padding:0"><div class="story"><div class="im"><img loading="lazy" src="img/story.webp" alt="بيتنا"></div>
+<div class="tx"><span class="lat">BEITNA</span><h2>البيت مش ديكور، البيت تفاصيل.</h2><p>بنختار أدوات بتستعمل كل يوم وبتفضل حلوة بعد سنين: خشب زان، ستانلس تقيل، قطن مغسول. كل قطعة في بيتنا ليها وظيفة واضحة، وبتحل مشكلة صغيرة في البيت — مش بس بتتفرج عليها.</p>
+<a class="btn ghost" href="shop.html">اتفرج على التشكيلة</a></div></div></section>
+<section><div class="wrap"><div class="sechead"><div><span class="lat">BEST SELLERS</span><h2>الأكثر طلبًا</h2></div></div>
+<div class="grid"><article class="card rv" data-cat="decor" data-p="1600" data-n="0">
+<a href="product-be01.html"><div class="ph"><img loading="lazy" src="img/be01.webp" alt="صينية تقديم مذهبة" width="1000" height="1333"><span class="tag">جديد</span></div></a>
+<a href="product-be01.html"><h3 class="nm">صينية تقديم مذهبة</h3></a>
+<div class="pr">1,600 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="be01">أضف للسلة</button></article><article class="card rv" data-cat="decor" data-p="420" data-n="1">
+<a href="product-be02.html"><div class="ph"><img loading="lazy" src="img/be02.webp" alt="صينية خشب بيضاوي" width="1000" height="1333"><span class="tag">جديد</span></div></a>
+<a href="product-be02.html"><h3 class="nm">صينية خشب بيضاوي</h3></a>
+<div class="pr">420 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="be02">أضف للسلة</button></article><article class="card rv" data-cat="decor" data-p="540" data-n="2">
+<a href="product-be03.html"><div class="ph"><img loading="lazy" src="img/be03.webp" alt="صينية خشب بحواف عالية" width="1000" height="1333"><span class="tag">جديد</span></div></a>
+<a href="product-be03.html"><h3 class="nm">صينية خشب بحواف عالية</h3></a>
+<div class="pr">540 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="be03">أضف للسلة</button></article><article class="card rv" data-cat="decor" data-p="450" data-n="3">
+<a href="product-be04.html"><div class="ph"><img loading="lazy" src="img/be04.webp" alt="فازة سيراميك صغيرة" width="1000" height="1333"></div></a>
+<a href="product-be04.html"><h3 class="nm">فازة سيراميك صغيرة</h3></a>
+<div class="pr">450 ج.م</div>
+<div class="mt">متعدد</div>
+<button class="add" data-add="be04">أضف للسلة</button></article></div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="trust"><div><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><b>الدفع عند الاستلام</b><span>تدفعي لما الأوردر يوصلك</span></div><div><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><b>توصيل ٢–٤ أيام</b><span>لكل محافظات مصر، مجانًا فوق ١٢٠٠ جنيه</span></div><div><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><b>استبدال ١٤ يوم</b><span>القطعة مش زي ما توقعتِ؟ بنستبدلها</span></div><div><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><b>تغليف آمن</b><span>كل حاجة بتتغلف بحشو كامل قبل الشحن</span></div></div></div></section>
+</main><footer class="foot"><div class="wrap">
+<div class="top">
+<div><p class="big">بيتنا</p><p style="color:var(--muted);font-size:13.5px;max-width:34ch;margin:0">أدوات منزلية عملية بمواد طبيعية. بنشحن لكل محافظات مصر.</p></div>
+<div><h4>المتجر</h4><ul><li><a href="shop.html">كل المنتجات</a></li><li><a href="shop.html?cat=kitchen">مطبخ</a></li><li><a href="shop.html?cat=organize">تنظيم</a></li><li><a href="shop.html?cat=decor">ديكور</a></li><li><a href="shop.html?cat=bedding">مفروشات</a></li></ul></div>
+<div><h4>المساعدة</h4><ul><li><a href="index.html#story">عن البراند</a></li><li>الشحن والاستبدال</li><li>سياسة الخصوصية</li><li>تواصل على واتساب</li></ul></div>
+</div>
+<div class="bt"><span>© ٢٠٢٦ بيتنا — كل الحقوق محفوظة</span><span>الدفع عند الاستلام · توصيل ٢–٤ أيام</span></div>
+</div></footer><script>window.DATA={"slug": "beitna", "brand": "بيتنا", "cur": "ج.م", "freeShip": 1200, "ship": 45, "phone": "201000000003", "formKey": "c416bbd9b5b75d7f75f653db04f59a3d", "code": "BT", "products": [{"id": "be01", "t": "صينية تقديم مذهبة", "p": 1600, "img": "be01", "sz": ["قطعة واحدة"]}, {"id": "be02", "t": "صينية خشب بيضاوي", "p": 420, "img": "be02", "sz": ["قطعة واحدة"]}, {"id": "be03", "t": "صينية خشب بحواف عالية", "p": 540, "img": "be03", "sz": ["قطعة واحدة"]}, {"id": "be04", "t": "فازة سيراميك صغيرة", "p": 450, "img": "be04", "sz": ["قطعة واحدة"]}, {"id": "be05", "t": "ممسحة أرضية مايكروفايبر", "p": 539, "img": "be05", "sz": ["قطعة واحدة"]}, {"id": "be06", "t": "بولة سلطة بورسلان أزرق", "p": 363, "img": "be06", "sz": ["قطعة واحدة"]}, {"id": "be07", "t": "ديسبنسر مشروبات زجاج ٢×٢.٣ لتر", "p": 968, "img": "be07", "sz": ["قطعة واحدة"]}, {"id": "be08", "t": "بولة سلطة بورسلان كبيرة", "p": 627, "img": "be08", "sz": ["قطعة واحدة"]}, {"id": "be09", "t": "بولة سلطة أبيض وأسود", "p": 363, "img": "be09", "sz": ["قطعة واحدة"]}, {"id": "be10", "t": "طبق بورسلان أزرق", "p": 220, "img": "be10", "sz": ["قطعة واحدة"]}, {"id": "be11", "t": "طبق مربع بورسلان", "p": 330, "img": "be11", "sz": ["قطعة واحدة"]}, {"id": "be12", "t": "صينية فرن بورسلان", "p": 275, "img": "be12", "sz": ["قطعة واحدة"]}, {"id": "be13", "t": "طاسة جرانيت ٢٨ سم", "p": 1936, "img": "be13", "sz": ["قطعة واحدة"]}, {"id": "be14", "t": "ترمس ستانلس ١ لتر", "p": 1507, "img": "be14", "sz": ["قطعة واحدة"]}, {"id": "be15", "t": "ستاند كيك دورين", "p": 1177, "img": "be15", "sz": ["قطعة واحدة"]}, {"id": "be16", "t": "طبق شوربة بورسلان", "p": 608, "img": "be16", "sz": ["قطعة واحدة"]}, {"id": "be17", "t": "حلة استانلس بغطاء زجاج", "p": 935, "img": "be17", "sz": ["قطعة واحدة"]}, {"id": "be18", "t": "علبة تخزين زجاج ٦٣٥ مل", "p": 176, "img": "be18", "sz": ["قطعة واحدة"]}, {"id": "be19", "t": "مج سيراميك بيد كرات", "p": 99, "img": "be19", "sz": ["قطعة واحدة"]}, {"id": "be20", "t": "مج سيراميك بنقشة فيونكات", "p": 115, "img": "be20", "sz": ["قطعة واحدة"]}, {"id": "be21", "t": "مج سيراميك بأقحوان أصفر", "p": 99, "img": "be21", "sz": ["قطعة واحدة"]}, {"id": "be22", "t": "مج سيراميك بتوليب وردي", "p": 99, "img": "be22", "sz": ["قطعة واحدة"]}, {"id": "be23", "t": "مج سيراميك بشجرة صنوبر", "p": 99, "img": "be23", "sz": ["قطعة واحدة"]}, {"id": "be24", "t": "مج سيراميك بشجرة زرقاء", "p": 99, "img": "be24", "sz": ["قطعة واحدة"]}, {"id": "be25", "t": "مج سيراميك أزرق", "p": 99, "img": "be25", "sz": ["قطعة واحدة"]}, {"id": "be26", "t": "حلة بورسلان بغطاء بيركس", "p": 322, "img": "be26", "sz": ["قطعة واحدة"]}, {"id": "be27", "t": "بولة سيراميك بيدين", "p": 65, "img": "be27", "sz": ["قطعة واحدة"]}, {"id": "be28", "t": "رامكن سيراميك", "p": 45, "img": "be28", "sz": ["قطعة واحدة"]}, {"id": "be29", "t": "مج سيراميك بقبضة", "p": 120, "img": "be29", "sz": ["قطعة واحدة"]}, {"id": "be30", "t": "باسكت مهملات مدور", "p": 185, "img": "be30", "sz": ["قطعة واحدة"]}, {"id": "be31", "t": "صينية خشب زان طبيعي", "p": 550, "img": "be31", "sz": ["قطعة واحدة"]}, {"id": "be32", "t": "صينية خشب وجه رخام", "p": 550, "img": "be32", "sz": ["قطعة واحدة"]}, {"id": "be33", "t": "سجادة حلف دائرية ١٠٠ سم", "p": 575, "img": "be33", "sz": ["قطعة واحدة"]}, {"id": "be34", "t": "سجادة حلف مستطيلة ٢٢٠×٨٠", "p": 820, "img": "be34", "sz": ["قطعة واحدة"]}, {"id": "be35", "t": "طقم بولات طاجن فخار ٣ قطع", "p": 180, "img": "be35", "sz": ["قطعة واحدة"]}, {"id": "be36", "t": "طقم بولات فخار ٦ قطع", "p": 250, "img": "be36", "sz": ["قطعة واحدة"]}, {"id": "be37", "t": "طقم سلال حلف ٣ قطع", "p": 450, "img": "be37", "sz": ["قطعة واحدة"]}, {"id": "be38", "t": "سلة فاكهة خشب", "p": 600, "img": "be38", "sz": ["قطعة واحدة"]}, {"id": "be39", "t": "صينية بيتزا خشب مانجو", "p": 650, "img": "be39", "sz": ["قطعة واحدة"]}, {"id": "be40", "t": "لوح بيتزا خشب", "p": 580, "img": "be40", "sz": ["قطعة واحدة"]}, {"id": "be41", "t": "طقم معالق وشوك هالة ٣٠ قطعة", "p": 2675, "img": "be41", "sz": ["قطعة واحدة"]}, {"id": "be42", "t": "طقم معالق وشوك نور ٣٠ قطعة", "p": 2200, "img": "be42", "sz": ["قطعة واحدة"]}, {"id": "be43", "t": "علاقة فوط مكرمية", "p": 440, "img": "be43", "sz": ["قطعة واحدة"]}, {"id": "be44", "t": "مج شوربة بورسلان", "p": 286, "img": "be44", "sz": ["قطعة واحدة"]}, {"id": "be45", "t": "طبق بورسلان أبيض وأسود", "p": 341, "img": "be45", "sz": ["قطعة واحدة"]}, {"id": "be46", "t": "حلة استانلس ١٨ سم", "p": 935, "img": "be46", "sz": ["قطعة واحدة"]}, {"id": "be47", "t": "حلة استانلس مضلعة", "p": 781, "img": "be47", "sz": ["قطعة واحدة"]}, {"id": "be48", "t": "طبق تقديم بورسلان ٣٦ سم", "p": 660, "img": "be48", "sz": ["قطعة واحدة"]}, {"id": "be49", "t": "طاسة شوي حديد زهر", "p": 792, "img": "be49", "sz": ["قطعة واحدة"]}, {"id": "be50", "t": "برطمان زجاج بغطاء خشب", "p": 352, "img": "be50", "sz": ["قطعة واحدة"]}, {"id": "be51", "t": "فوطة حمام قطن", "p": 814, "img": "be51", "sz": ["قطعة واحدة"]}, {"id": "be52", "t": "سلة تخزين سيزجراس", "p": 400, "img": "be52", "sz": ["قطعة واحدة"]}, {"id": "be53", "t": "غطاء مناديل سيزجراس", "p": 220, "img": "be53", "sz": ["قطعة واحدة"]}, {"id": "be54", "t": "طقم ملاعق خشب ٤ قطع", "p": 380, "img": "be54", "sz": ["قطعة واحدة"]}, {"id": "be55", "t": "صينية خشب ٥ أقسام", "p": 680, "img": "be55", "sz": ["قطعة واحدة"]}, {"id": "be56", "t": "طقم قهوة فخار أزرق", "p": 290, "img": "be56", "sz": ["قطعة واحدة"]}, {"id": "be57", "t": "طقم شمعدانات زجاج تركواز", "p": 1120, "img": "be57", "sz": ["قطعة واحدة"]}, {"id": "be58", "t": "كوب زجاج مزدوج", "p": 145, "img": "be58", "sz": ["قطعة واحدة"]}, {"id": "be59", "t": "طقم أكواب قياس فخار", "p": 750, "img": "be59", "sz": ["قطعة واحدة"]}, {"id": "be60", "t": "فنجان إسبريسو فخار", "p": 250, "img": "be60", "sz": ["قطعة واحدة"]}, {"id": "be61", "t": "منظم دوار ٣٦٠ درجة", "p": 455, "img": "be61", "sz": ["قطعة واحدة"]}, {"id": "be62", "t": "منظم مكياج دوار", "p": 289, "img": "be62", "sz": ["قطعة واحدة"]}]};</script><script src="app.js"></script></body></html>
