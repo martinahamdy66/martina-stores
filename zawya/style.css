@@ -23,6 +23,21 @@ button{font:inherit;color:inherit;cursor:pointer}
 .bar span{opacity:.92}
 @keyframes mq{from{transform:translateX(0)}to{transform:translateX(50%)}}
 
+
+/* mobile polish */
+@media(max-width:699px){
+.bar{white-space:normal}
+.bar .in{animation:none;flex-wrap:wrap;justify-content:center;gap:4px 14px;padding:9px 16px;width:100%}
+.bar .in span{font-size:11.5px}
+.bar .in span:nth-child(n+5){display:none}
+.hero .ov{background:linear-gradient(to top,rgba(0,0,0,.86) 0%,rgba(0,0,0,.55) 42%,rgba(0,0,0,.18) 100%)}
+.hero .copy{justify-content:flex-end;padding:0 22px 40px}
+.hero .copy>*{max-width:100%}
+.hero h1{margin:12px 0 14px}
+.hero p{font-size:14.5px;line-height:1.75;margin:0 0 30px;max-width:100%;padding-inline:0}
+.hero .btn{margin-top:6px}
+}
+
 /* header */
 .hdr{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--bg) 88%,transparent);
 backdrop-filter:blur(14px);border-bottom:1px solid var(--line);transition:padding .3s}
