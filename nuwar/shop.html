@@ -319,11 +319,12 @@ function checkoutWire() {
     orders.push({ ...payload, at: new Date().toISOString() });
     localStorage.setItem('orders_' + S.slug, JSON.stringify(orders));
     setCart([]);
-    document.getElementById('app').innerHTML = `<div class="wrap"><div class="done"><div class="big">✅</div><h2>تم استلام أوردرك</h2>
-      <p style="color:var(--muted)">رقم الأوردر: <b style="color:var(--fg)">${orderNo}</b><br>هنكلمك على ${phone} لتأكيد التوصيل. الدفع عند الاستلام.</p>
-      <p style="color:var(--muted);margin-top:6px">لو حابب تتأكد، ابعتلنا تفاصيل الأوردر على واتساب.</p>
-      <a class="btn" href="https://wa.me/${S.phone}?text=${encodeURIComponent('أوردر رقم ' + orderNo + ' — ' + name + ' — ' + phone + ' — ' + addr)}" target="_blank" rel="noopener" style="margin-inline-end:8px">أرسل على واتساب</a>
-      <a class="btn ghost" href="shop.html">كمّل تسوق</a></div></div>`;
+    const wa = 'https://wa.me/' + S.phone + '?text=' + encodeURIComponent('أوردر رقم ' + orderNo + ' — ' + name + ' — ' + phone + ' — ' + addr);
+    const doneHtml = '<div class="wrap"><div class="done"><div class="big">✅</div><h2>تم استلام أوردرك</h2>'
+      + '<p style="color:var(--muted)">رقم الأوردر: <b style="color:var(--fg)">' + orderNo + '</b><br>هنكلمك على ' + phone + ' لتأكيد التوصيل. الدفع عند الاستلام.</p>'
+      + '<a class="btn" href="' + wa + '" target="_blank" rel="noopener" style="margin-inline-end:8px">أرسل التفاصيل على واتساب</a>'
+      + '<a class="btn ghost" href="shop.html">كمّل تسوق</a></div></div>';
+    document.getElementById('app').innerHTML = doneHtml;
     window.scrollTo(0, 0);
   });
 }
